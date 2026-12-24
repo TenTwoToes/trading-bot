@@ -1,16 +1,48 @@
 {
- "generated_at": "2026-12-24T15:44:00+00:00",
+ "generated_at": "2026-12-24T21:33:11+00:00",
  "model": "NLP_BERT_Model (Robert's fine-tuned BERT, labels negative/neutral/positive)",
  "model_loaded": true,
  "max_headline_age_hours": 72,
  "tickers": {
   "SPY": {
    "n": 10,
-   "avg_score": -0.033,
-   "positive": 1,
-   "neutral": 7,
+   "avg_score": -0.024,
+   "positive": 2,
+   "neutral": 6,
    "negative": 2,
    "headlines": [
+    {
+     "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+     "published": "2026-12-24T17:13:25Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+     "label": "positive",
+     "score": 0.967
+    },
+    {
+     "title": "When Do I Have to Start Taking IRA Withdrawals?",
+     "published": "2026-12-24T16:55:24Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24",
+     "label": "neutral",
+     "score": -0.0
+    },
+    {
+     "title": "Cliff Cornell and the Truth About Zoomer Wealth",
+     "published": "2026-12-24T15:45:17Z",
+     "source": "etf.com",
+     "url": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "label": "neutral",
+     "score": 0.001
+    },
+    {
+     "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+     "published": "2026-12-24T15:44:33Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/",
+     "label": "positive",
+     "score": 0.051
+    },
     {
      "title": "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That\u2019s After a 30% Drop in Seven Weeks",
      "published": "2026-12-24T14:38:11Z",
@@ -58,48 +90,40 @@
      "url": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23",
      "label": "neutral",
      "score": 0.001
-    },
-    {
-     "title": "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
-     "published": "2026-12-23T19:17:54Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
-     "published": "2026-12-23T17:47:52Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/this-paint-company-turned-a-1000-investment-into-more-than-21000-in-20-years/",
-     "label": "positive",
-     "score": 0.924
-    },
-    {
-     "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-     "published": "2026-12-23T16:33:45Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/",
-     "label": "neutral",
-     "score": 0.0
-    },
-    {
-     "title": "Earned Interest: Gen Z Knows What Its Time Is Worth",
-     "published": "2026-12-23T15:12:40Z",
-     "source": "etf.com",
-     "url": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-     "label": "neutral",
-     "score": 0.003
     }
    ]
   },
   "QQQ": {
    "n": 10,
-   "avg_score": 0.132,
-   "positive": 2,
+   "avg_score": 0.275,
+   "positive": 3,
    "neutral": 7,
-   "negative": 1,
+   "negative": 0,
    "headlines": [
+    {
+     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+     "published": "2026-12-24T17:12:08Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+     "label": "positive",
+     "score": 0.963
+    },
+    {
+     "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+     "published": "2026-12-24T16:50:12Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
+     "label": "neutral",
+     "score": 0.001
+    },
+    {
+     "title": "Cliff Cornell and the Truth About Zoomer Wealth",
+     "published": "2026-12-24T15:45:17Z",
+     "source": "etf.com",
+     "url": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "label": "neutral",
+     "score": 0.001
+    },
     {
      "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
      "published": "2026-12-24T14:18:06Z",
@@ -155,30 +179,6 @@
      "url": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
      "label": "neutral",
      "score": 0.003
-    },
-    {
-     "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
-     "published": "2026-12-23T14:59:22Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/",
-     "label": "negative",
-     "score": -0.466
-    },
-    {
-     "title": "Big Morning for Economic Data, Pre-Markets Mixed",
-     "published": "2026-12-23T14:43:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html",
-     "label": "neutral",
-     "score": -0.002
-    },
-    {
-     "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
-     "published": "2026-12-23T14:06:53Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html",
-     "label": "neutral",
-     "score": -0.002
     }
    ]
   },
@@ -240,10 +240,10 @@
    ]
   },
   "DIA": {
-   "n": 8,
-   "avg_score": 0.001,
+   "n": 7,
+   "avg_score": -0.001,
    "positive": 1,
-   "neutral": 5,
+   "neutral": 4,
    "negative": 2,
    "headlines": [
     {
@@ -301,24 +301,40 @@
      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
      "label": "positive",
      "score": 0.968
-    },
-    {
-     "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
-     "published": "2026-12-21T17:10:53Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-softens-amgen-specific-171053782.html",
-     "label": "neutral",
-     "score": 0.013
     }
    ]
   },
   "XLK": {
    "n": 10,
-   "avg_score": -0.15,
-   "positive": 1,
-   "neutral": 6,
-   "negative": 3,
+   "avg_score": 0.064,
+   "positive": 3,
+   "neutral": 5,
+   "negative": 2,
    "headlines": [
+    {
+     "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+     "published": "2026-12-24T18:32:21Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
+     "label": "positive",
+     "score": 0.157
+    },
+    {
+     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+     "published": "2026-12-24T17:12:08Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+     "label": "positive",
+     "score": 0.963
+    },
+    {
+     "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
+     "published": "2026-12-24T16:58:42Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html",
+     "label": "neutral",
+     "score": -0.001
+    },
     {
      "title": "Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?",
      "published": "2026-12-24T10:20:02Z",
@@ -374,40 +390,32 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205328951.html",
      "label": "negative",
      "score": -0.589
-    },
-    {
-     "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
-     "published": "2026-12-22T20:18:53Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-warns-chip-stock-selling-201853331.html",
-     "label": "neutral",
-     "score": -0.006
-    },
-    {
-     "title": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
-     "published": "2026-12-22T18:39:00Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-tuesday-183900711.html",
-     "label": "neutral",
-     "score": -0.105
-    },
-    {
-     "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-     "published": "2026-12-22T18:10:21Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-     "label": "negative",
-     "score": -0.905
     }
    ]
   },
   "XLF": {
    "n": 10,
-   "avg_score": 0.117,
-   "positive": 3,
-   "neutral": 6,
-   "negative": 1,
+   "avg_score": 0.393,
+   "positive": 5,
+   "neutral": 5,
+   "negative": 0,
    "headlines": [
+    {
+     "title": "Sector Update: Financial Stocks Rise in Afternoon Trading",
+     "published": "2026-12-24T17:42:38Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-174238033.html",
+     "label": "positive",
+     "score": 0.89
+    },
+    {
+     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+     "published": "2026-12-24T17:12:08Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+     "label": "positive",
+     "score": 0.963
+    },
     {
      "title": "Sector Update: Financial Stocks Mixed Pre-Bell Thursday",
      "published": "2026-12-24T14:03:02Z",
@@ -471,32 +479,32 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-tuesday-190139766.html",
      "label": "neutral",
      "score": 0.022
-    },
-    {
-     "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-     "published": "2026-12-22T18:10:21Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-     "label": "negative",
-     "score": -0.905
-    },
-    {
-     "title": "Sector Update: Financial Stocks Edge Higher Pre-Bell Tuesday",
-     "published": "2026-12-22T14:26:53Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-142653990.html",
-     "label": "neutral",
-     "score": -0.0
     }
    ]
   },
   "XLV": {
-   "n": 7,
-   "avg_score": 0.227,
+   "n": 6,
+   "avg_score": 0.183,
    "positive": 2,
-   "neutral": 5,
+   "neutral": 4,
    "negative": 0,
    "headlines": [
+    {
+     "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+     "published": "2026-12-24T18:32:21Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
+     "label": "positive",
+     "score": 0.157
+    },
+    {
+     "title": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+     "published": "2026-12-24T17:23:10Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-thursday-172310482.html",
+     "label": "neutral",
+     "score": -0.001
+    },
     {
      "title": "Sector Update: Healthcare Stocks Higher Late Afternoon",
      "published": "2026-12-23T20:57:25Z",
@@ -528,40 +536,48 @@
      "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-premarket-142237340.html",
      "label": "neutral",
      "score": -0.001
-    },
-    {
-     "title": "Sector Update: Healthcare Stocks Rise Late Afternoon",
-     "published": "2026-12-21T20:46:08Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-rise-afternoon-204608681.html",
-     "label": "positive",
-     "score": 0.662
-    },
-    {
-     "title": "A Services Economy Didn't Spare The S&P 500",
-     "published": "2026-12-21T20:10:16Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21",
-     "label": "neutral",
-     "score": -0.027
-    },
-    {
-     "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
-     "published": "2026-12-21T17:10:53Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-softens-amgen-specific-171053782.html",
-     "label": "neutral",
-     "score": 0.013
     }
    ]
   },
   "XLE": {
    "n": 10,
-   "avg_score": 0.213,
-   "positive": 4,
+   "avg_score": 0.519,
+   "positive": 6,
    "neutral": 4,
-   "negative": 2,
+   "negative": 0,
    "headlines": [
+    {
+     "title": "Sector Update: Energy Stocks Rise Thursday Afternoon",
+     "published": "2026-12-24T17:35:18Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-thursday-173518526.html",
+     "label": "positive",
+     "score": 0.422
+    },
+    {
+     "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+     "published": "2026-12-24T17:13:25Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+     "label": "positive",
+     "score": 0.967
+    },
+    {
+     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+     "published": "2026-12-24T17:12:08Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+     "label": "positive",
+     "score": 0.963
+    },
+    {
+     "title": "Inflation Added $3,700 To A $100,000 Budget. Which Part Will Last?",
+     "published": "2026-12-24T17:05:06Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/xle/articles/638127/inflation-added-3-700-to-a-100-000-budget-which-part-will-last/2026-12-24",
+     "label": "neutral",
+     "score": 0.003
+    },
     {
      "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
      "published": "2026-12-24T14:21:40Z",
@@ -609,38 +625,6 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
      "label": "positive",
      "score": 0.927
-    },
-    {
-     "title": "Sector Update: Energy Stocks Decline Premarket Wednesday",
-     "published": "2026-12-23T14:28:17Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142817881.html",
-     "label": "negative",
-     "score": -0.888
-    },
-    {
-     "title": "Sector Update: Energy Stocks Gain Late Afternoon",
-     "published": "2026-12-22T21:00:06Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210006614.html",
-     "label": "positive",
-     "score": 0.819
-    },
-    {
-     "title": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
-     "published": "2026-12-22T18:46:15Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184615472.html",
-     "label": "neutral",
-     "score": 0.267
-    },
-    {
-     "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-     "published": "2026-12-22T18:10:21Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-     "label": "negative",
-     "score": -0.905
     }
    ]
   },
@@ -653,12 +637,20 @@
    "headlines": []
   },
   "XLY": {
-   "n": 8,
-   "avg_score": 0.14,
-   "positive": 1,
-   "neutral": 7,
+   "n": 7,
+   "avg_score": 0.282,
+   "positive": 2,
+   "neutral": 5,
    "negative": 0,
    "headlines": [
+    {
+     "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
+     "published": "2026-12-24T17:15:22Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
+     "label": "positive",
+     "score": 0.859
+    },
     {
      "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
      "published": "2026-12-23T20:57:44Z",
@@ -706,32 +698,24 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-state-street-consumer-discretionary-102002952.html",
      "label": "neutral",
      "score": -0.0
-    },
-    {
-     "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-     "published": "2026-12-21T21:01:06Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210106059.html",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
-     "published": "2026-12-21T19:05:05Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-190505027.html",
-     "label": "neutral",
-     "score": -0.001
     }
    ]
   },
   "XLP": {
-   "n": 9,
-   "avg_score": -0.166,
-   "positive": 0,
-   "neutral": 7,
+   "n": 8,
+   "avg_score": -0.076,
+   "positive": 1,
+   "neutral": 5,
    "negative": 2,
    "headlines": [
+    {
+     "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
+     "published": "2026-12-24T17:15:22Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
+     "label": "positive",
+     "score": 0.859
+    },
     {
      "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
      "published": "2026-12-24T13:26:45Z",
@@ -787,30 +771,14 @@
      "url": "https://www.trefis.com/stock/xlp/articles/637332/how-much-xlp-each-10-cut-the-2008-fall-2-3-points-left-you-3-3-poorer/2026-12-22",
      "label": "negative",
      "score": -0.893
-    },
-    {
-     "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-     "published": "2026-12-21T21:01:06Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210106059.html",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "A Services Economy Didn't Spare The S&P 500",
-     "published": "2026-12-21T20:10:16Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21",
-     "label": "neutral",
-     "score": -0.027
     }
    ]
   },
   "XLU": {
-   "n": 4,
-   "avg_score": -0.23,
-   "positive": 1,
-   "neutral": 1,
+   "n": 2,
+   "avg_score": -0.931,
+   "positive": 0,
+   "neutral": 0,
    "negative": 2,
    "headlines": [
     {
@@ -828,49 +796,32 @@
      "url": "https://www.trefis.com/stock/xlu/articles/637334/hold-xlu-12-of-14-dips-like-this-since-2005-were-higher-a-year-later/2026-12-22",
      "label": "negative",
      "score": -0.915
-    },
-    {
-     "title": "A Services Economy Didn't Spare The S&P 500",
-     "published": "2026-12-21T20:10:16Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21",
-     "label": "neutral",
-     "score": -0.027
-    },
-    {
-     "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
-     "published": "2026-12-21T18:43:32Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/etf/2026/12/21/vistra-jumped-nearly-7-on-a-20-year-amazon-nuclear-deal-the-stock-makes-up-about-3-of-the-utilities-etf-xlu/",
-     "label": "positive",
-     "score": 0.97
     }
    ]
   },
   "XLB": {
-   "n": 1,
-   "avg_score": -0.71,
+   "n": 0,
+   "avg_score": null,
    "positive": 0,
    "neutral": 0,
+   "negative": 0,
+   "headlines": []
+  },
+  "XLRE": {
+   "n": 7,
+   "avg_score": 0.068,
+   "positive": 2,
+   "neutral": 4,
    "negative": 1,
    "headlines": [
     {
-     "title": "XLB: No Five-Year Win Over The Market Since 2009",
-     "published": "2026-12-21T19:30:11Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/xlb/articles/637002/keep-xlb-10-000-became-23-500-in-10-years-the-s-p-500-fund-37-700/2026-12-21",
-     "label": "negative",
-     "score": -0.71
-    }
-   ]
-  },
-  "XLRE": {
-   "n": 8,
-   "avg_score": -0.055,
-   "positive": 1,
-   "neutral": 6,
-   "negative": 1,
-   "headlines": [
+     "title": "Sector Update: Financial Stocks Rise in Afternoon Trading",
+     "published": "2026-12-24T17:42:38Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-174238033.html",
+     "label": "positive",
+     "score": 0.89
+    },
     {
      "title": "Sector Update: Financial Stocks Advance Late Afternoon",
      "published": "2026-12-23T21:03:50Z",
@@ -918,30 +869,14 @@
      "url": "https://www.barchart.com/story/news/9388896/essex-property-trust-stock-is-ess-underperforming-the-real-estate-sector",
      "label": "negative",
      "score": -0.945
-    },
-    {
-     "title": "A Services Economy Didn't Spare The S&P 500",
-     "published": "2026-12-21T20:10:16Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21",
-     "label": "neutral",
-     "score": -0.027
-    },
-    {
-     "title": "Sector Update: Financial Stocks Advance Monday Afternoon",
-     "published": "2026-12-21T18:56:58Z",
-     "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-monday-185658400.html",
-     "label": "neutral",
-     "score": -0.0
     }
    ]
   },
   "XLC": {
-   "n": 2,
-   "avg_score": -0.473,
+   "n": 1,
+   "avg_score": -0.946,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 0,
    "negative": 1,
    "headlines": [
     {
@@ -951,24 +886,24 @@
      "url": "https://www.barchart.com/story/news/9409122/reddit-stock-is-rddt-underperforming-the-communication-service-sector",
      "label": "negative",
      "score": -0.946
-    },
-    {
-     "title": "Why Verizon\u2019s Risks Could Look Smaller Inside 3 ETFs",
-     "published": "2026-12-21T18:11:48Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-verizon-risks-could-look-181148436.html",
-     "label": "neutral",
-     "score": -0.001
     }
    ]
   },
   "TLT": {
-   "n": 2,
-   "avg_score": -0.416,
+   "n": 3,
+   "avg_score": -0.277,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 2,
    "negative": 1,
    "headlines": [
+    {
+     "title": "Cliff Cornell and the Truth About Zoomer Wealth",
+     "published": "2026-12-24T15:45:17Z",
+     "source": "etf.com",
+     "url": "https://www.etf.com/sections/advisor-center/cliff-cornell-and-truth-about-zoomer-wealth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "label": "neutral",
+     "score": 0.001
+    },
     {
      "title": "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
      "published": "2026-12-24T12:13:47Z",
@@ -1010,6 +945,14 @@
    "neutral": 7,
    "negative": 2,
    "headlines": [
+    {
+     "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
+     "published": "2026-12-24T15:10:00Z",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/beyond-fed-rate-hikes-why-151000460.html",
+     "label": "neutral",
+     "score": 0.0
+    },
     {
      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
      "published": "2026-12-24T04:26:00Z",
@@ -1081,14 +1024,6 @@
      "url": "https://finance.yahoo.com/markets/commodities/articles/veteran-economist-flags-major-hurdle-112045002.html",
      "label": "neutral",
      "score": 0.001
-    },
-    {
-     "title": "Every Christmas Since 2015, a Grandmother Gave Each of Her 3 Grandchildren a 1-Ounce Gold Coin. Now 76, the 33 Coins She Paid About $61,800 For Are Worth About $121,800",
-     "published": "2026-12-22T04:24:00Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/personal-finance/2026/12/21/every-christmas-since-2015-a-grandmother-gave-each-of-her-3-grandchildren-a-1-ounce-gold-coin-now-76-the-33-coins-she-paid-about-61800-for-are-worth-about-121800/",
-     "label": "neutral",
-     "score": 0.002
     }
    ]
   },
@@ -1142,11 +1077,19 @@
   },
   "AAPL": {
    "n": 10,
-   "avg_score": -0.279,
-   "positive": 0,
-   "neutral": 6,
-   "negative": 4,
+   "avg_score": 0.376,
+   "positive": 5,
+   "neutral": 4,
+   "negative": 1,
    "headlines": [
+    {
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "published": "2026-12-24T18:24:43Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+     "label": "positive",
+     "score": 0.958
+    },
     {
      "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
      "published": "2026-12-24T15:07:21Z",
@@ -1172,68 +1115,60 @@
      "score": -0.942
     },
     {
-     "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
-     "published": "2026-12-24T14:39:53Z",
+     "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+     "published": "2026-12-24T21:20:02Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
+     "label": "positive",
+     "score": 0.881
+    },
+    {
+     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+     "published": "2026-12-24T21:20:02Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+     "label": "neutral",
+     "score": -0.001
+    },
+    {
+     "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+     "published": "2026-12-24T21:10:23Z",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
+     "label": "positive",
+     "score": 0.509
+    },
+    {
+     "title": "Apple Stock Forecast: Top Analyst Calls AAPL the \u2018Toll Collector on the AI Highway,\u2019 Sees 17% Upside Ahead",
+     "published": "2026-12-24T20:04:46Z",
+     "source": "TipRanks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
+     "label": "positive",
+     "score": 0.966
+    },
+    {
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+     "label": "positive",
+     "score": 0.947
+    },
+    {
+     "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
+     "published": "2026-12-24T18:32:00Z",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html",
      "label": "neutral",
-     "score": 0.036
-    },
-    {
-     "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
-     "published": "2026-12-24T14:30:30Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24",
-     "label": "neutral",
-     "score": -0.005
-    },
-    {
-     "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-     "published": "2026-12-24T14:25:38Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
-     "label": "negative",
-     "score": -0.812
-    },
-    {
-     "title": "Jim Cramer: Lower DRAM Prices \u201cWould Really Help\u201d Apple. Micron Owners Are Rooting for the Opposite",
-     "published": "2026-12-24T13:50:51Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/jim-cramer-lower-dram-prices-would-really-help-apple-micron-owners-are-rooting-for-the-opposite?ref=yahoofinance&tlnk=yf-261224-gc65ppcg",
-     "label": "negative",
-     "score": -0.594
-    },
-    {
-     "title": "What Is Options Market Telling Us About Meta Stock?",
-     "published": "2026-12-24T13:40:05Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/meta/articles/638270/what-is-options-market-telling-us-about-meta-stock/2026-12-24",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here\u2019s What $100,000 in Each Did Over 10 Years",
-     "published": "2026-12-24T13:33:09Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/berkshire-hathaway-puts-60-of-its-stock-portfolio-in-just-4-companies-heres-what-100000-in-each-did-over-10-years/",
-     "label": "neutral",
-     "score": 0.0
-    },
-    {
-     "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands \u2014 Gene Munster Sees \u2018Little To No Impact\u2019 On Meta, Apple",
-     "published": "2026-12-24T13:27:56Z",
-     "source": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/meta-ordered-to-halt-smart-glasses-sales-in-netherlands-gene-munster-sees-little-to-no-impact-on-meta-apple/cNdkHTMRaJJ",
-     "label": "negative",
-     "score": -0.913
+     "score": -0.001
     }
    ]
   },
   "MSFT": {
    "n": 10,
-   "avg_score": -0.173,
-   "positive": 0,
-   "neutral": 8,
+   "avg_score": 0.097,
+   "positive": 3,
+   "neutral": 5,
    "negative": 2,
    "headlines": [
     {
@@ -1245,86 +1180,134 @@
      "score": 0.004
     },
     {
-     "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
-     "published": "2026-12-24T15:24:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/",
-     "label": "neutral",
-     "score": -0.0
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "published": "2026-12-24T18:24:43Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+     "label": "positive",
+     "score": 0.958
     },
     {
-     "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-     "published": "2026-12-24T15:23:52Z",
+     "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+     "published": "2026-12-24T17:35:04Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
+     "label": "neutral",
+     "score": -0.13
+    },
+    {
+     "title": "Nvidia Can \u201cDo 20 Bucks a Share in Earnings in 2028\u201d Without China, per Brad Gerstner. Time to Buy?",
+     "published": "2026-12-24T17:16:30Z",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/nvidia-can-do-20-bucks-a-share-in-earnings-in-2028-without-china-per-brad-gerstner-time-to-buy?ref=yahoofinance&tlnk=yf-261224-jr5rp5gh",
+     "label": "neutral",
+     "score": 0.009
+    },
+    {
+     "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+     "published": "2026-12-24T16:46:18Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html",
+     "label": "positive",
+     "score": 0.865
+    },
+    {
+     "title": "Microsoft Has More Demand Than It Can Supply",
+     "published": "2026-12-24T16:35:28Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
+     "label": "neutral",
+     "score": 0.021
+    },
+    {
+     "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+     "published": "2026-12-24T16:08:10Z",
+     "source": "Insider Monkey",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
+     "label": "negative",
+     "score": -0.793
+    },
+    {
+     "title": "How Much Further Could HubSpot Stock Fall?",
+     "published": "2026-12-24T16:05:05Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/hubs/articles/638398/how-much-further-could-hubspot-stock-fall/2026-12-24",
+     "label": "neutral",
+     "score": -0.055
+    },
+    {
+     "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+     "published": "2026-12-24T16:04:49Z",
      "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/",
-     "label": "neutral",
-     "score": 0.016
+     "url": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/",
+     "label": "positive",
+     "score": 0.761
     },
     {
-     "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
-     "published": "2026-12-24T15:10:19Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-rents-us-data-151019820.html",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "AI picks 3 stocks to buy for 2027 and not touch for the rest of the year",
-     "published": "2026-12-24T14:50:36Z",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-picks-3-stocks-buy-145036809.html",
-     "label": "neutral",
-     "score": 0.001
-    },
-    {
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "published": "2026-12-24T14:45:00Z",
+     "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+     "published": "2026-12-24T16:00:00Z",
      "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
+     "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
      "label": "negative",
-     "score": -0.942
-    },
-    {
-     "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-     "published": "2026-12-24T14:25:38Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/",
-     "label": "negative",
-     "score": -0.812
-    },
-    {
-     "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
-     "published": "2026-12-24T14:20:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/billionaire-bill-ackman-has-usd4-2-billion-invested-in-these-2-dirt-cheap-artificial-intelligence-ai-stocks/",
-     "label": "neutral",
-     "score": 0.0
-    },
-    {
-     "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-     "published": "2026-12-24T14:18:06Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech",
-     "published": "2026-12-24T14:08:53Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-leads-ai-trade-140853593.html",
-     "label": "neutral",
-     "score": 0.001
+     "score": -0.665
     }
    ]
   },
   "NVDA": {
    "n": 10,
-   "avg_score": 0.049,
+   "avg_score": -0.019,
    "positive": 1,
-   "neutral": 8,
-   "negative": 1,
+   "neutral": 7,
+   "negative": 2,
    "headlines": [
+    {
+     "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+     "published": "2026-12-24T18:37:27Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
+     "label": "neutral",
+     "score": -0.001
+    },
+    {
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+     "label": "positive",
+     "score": 0.947
+    },
+    {
+     "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+     "published": "2026-12-24T18:33:42Z",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+     "label": "neutral",
+     "score": 0.0
+    },
+    {
+     "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+     "published": "2026-12-24T18:29:18Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
+     "label": "neutral",
+     "score": -0.001
+    },
+    {
+     "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+     "published": "2026-12-24T16:00:00Z",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
+     "label": "negative",
+     "score": -0.665
+    },
+    {
+     "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
+     "published": "2026-12-24T13:32:53Z",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html",
+     "label": "neutral",
+     "score": -0.016
+    },
     {
      "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
      "published": "2026-12-24T15:07:21Z",
@@ -1337,7 +1320,7 @@
      "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
      "published": "2026-12-24T15:00:00Z",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html",
+     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html",
      "label": "neutral",
      "score": 0.045
     },
@@ -1356,63 +1339,15 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
      "label": "negative",
      "score": -0.942
-    },
-    {
-     "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
-     "published": "2026-12-24T14:10:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
-     "label": "neutral",
-     "score": 0.008
-    },
-    {
-     "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
-     "published": "2026-12-24T13:32:53Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html",
-     "label": "neutral",
-     "score": -0.016
-    },
-    {
-     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "published": "2026-12-24T13:00:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-     "label": "positive",
-     "score": 0.924
-    },
-    {
-     "title": "The 10 biggest AI moments of 2026, ranked",
-     "published": "2026-12-24T12:00:00Z",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
-     "label": "neutral",
-     "score": 0.033
-    },
-    {
-     "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-     "published": "2026-12-24T11:00:00Z",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "BC-Most Active Stocks",
-     "published": "2026-12-24T15:30:18Z",
-     "source": "Associated Press",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html",
-     "label": "neutral",
-     "score": -0.0
     }
    ]
   },
   "AMZN": {
    "n": 10,
-   "avg_score": 0.125,
-   "positive": 2,
+   "avg_score": 0.267,
+   "positive": 3,
    "neutral": 7,
-   "negative": 1,
+   "negative": 0,
    "headlines": [
     {
      "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
@@ -1423,85 +1358,85 @@
      "score": -0.002
     },
     {
-     "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-     "published": "2026-12-24T15:07:21Z",
+     "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+     "published": "2026-12-24T20:00:00Z",
+     "source": "TheStreet",
+     "url": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
+     "label": "positive",
+     "score": 0.867
+    },
+    {
+     "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+     "published": "2026-12-24T18:39:02Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+     "label": "neutral",
+     "score": 0.001
+    },
+    {
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
-     "label": "neutral",
-     "score": 0.435
-    },
-    {
-     "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It\u2019s One of the Cheapest Stocks in the Market",
-     "published": "2026-12-24T14:47:08Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/amazon-is-up-nearly-18-this-year-and-jim-cramer-still-thinks-its-one-of-the-cheapest-stocks-in-the-market/",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
      "label": "positive",
-     "score": 0.972
+     "score": 0.947
     },
     {
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "published": "2026-12-24T14:45:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
-     "label": "negative",
-     "score": -0.942
-    },
-    {
-     "title": "CoreWeave's $846 Million Interest Bill Decides Its Recovery",
-     "published": "2026-12-24T14:20:04Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/crwv/articles/638285/coreweave-s-846-million-interest-bill-decides-its-recovery/2026-12-24",
-     "label": "neutral",
-     "score": -0.0
-    },
-    {
-     "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
-     "published": "2026-12-24T14:20:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/billionaire-bill-ackman-has-usd4-2-billion-invested-in-these-2-dirt-cheap-artificial-intelligence-ai-stocks/",
-     "label": "neutral",
-     "score": 0.0
-    },
-    {
-     "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
-     "published": "2026-12-24T14:03:19Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/",
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "published": "2026-12-24T18:24:43Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
      "label": "positive",
-     "score": 0.773
+     "score": 0.958
     },
     {
-     "title": "What Could Amazon\u2019s AWS Business Be Worth by 2027?",
-     "published": "2026-12-24T13:47:49Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/what-could-amazons-aws-business-be-worth-by-2027/",
+     "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+     "published": "2026-12-24T17:38:41Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html",
      "label": "neutral",
-     "score": 0.005
+     "score": 0.001
     },
     {
-     "title": "What Is Options Market Telling Us About Meta Stock?",
-     "published": "2026-12-24T13:40:05Z",
+     "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+     "published": "2026-12-24T17:35:04Z",
      "source": "Trefis",
-     "url": "https://www.trefis.com/stock/meta/articles/638270/what-is-options-market-telling-us-about-meta-stock/2026-12-24",
+     "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
      "label": "neutral",
-     "score": 0.002
+     "score": -0.13
     },
     {
-     "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-     "published": "2026-12-24T13:38:01Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
+     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+     "published": "2026-12-24T16:47:17Z",
+     "source": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
      "label": "neutral",
-     "score": 0.002
+     "score": 0.003
+    },
+    {
+     "title": "Microsoft Has More Demand Than It Can Supply",
+     "published": "2026-12-24T16:35:28Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
+     "label": "neutral",
+     "score": 0.021
+    },
+    {
+     "title": "What Can Make Netflix Stock A Buy?",
+     "published": "2026-12-24T16:30:16Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24",
+     "label": "neutral",
+     "score": 0.003
     }
    ]
   },
   "GOOGL": {
    "n": 10,
-   "avg_score": 0.094,
-   "positive": 2,
-   "neutral": 7,
-   "negative": 1,
+   "avg_score": 0.384,
+   "positive": 4,
+   "neutral": 6,
+   "negative": 0,
    "headlines": [
     {
      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
@@ -1512,85 +1447,85 @@
      "score": 0.004
     },
     {
-     "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
-     "published": "2026-12-24T15:24:02Z",
+     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+     "published": "2026-12-24T21:20:02Z",
      "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/",
-     "label": "neutral",
-     "score": -0.0
-    },
-    {
-     "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
-     "published": "2026-12-24T15:18:32Z",
-     "source": "Reuters",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-     "label": "positive",
-     "score": 0.971
-    },
-    {
-     "title": "AI picks 3 stocks to buy for 2027 and not touch for the rest of the year",
-     "published": "2026-12-24T14:50:36Z",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-picks-3-stocks-buy-145036809.html",
-     "label": "neutral",
-     "score": 0.001
-    },
-    {
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "published": "2026-12-24T14:45:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
-     "label": "negative",
-     "score": -0.942
-    },
-    {
-     "title": "Reddit Plays the Scrooge",
-     "published": "2026-12-24T14:36:20Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/reddit-plays-the-scrooge/",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
      "label": "neutral",
      "score": -0.001
     },
     {
-     "title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
-     "published": "2026-12-24T14:22:24Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/ai-ate-the-buybacks-alphabet-and-meta-went-from-66-billion-to-zero/",
-     "label": "positive",
-     "score": 0.901
-    },
-    {
-     "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
-     "published": "2026-12-24T14:04:32Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/",
+     "title": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
+     "published": "2026-12-24T20:16:50Z",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-why-drawing-fresh-201650382.html",
      "label": "neutral",
-     "score": 0.002
+     "score": -0.001
     },
     {
-     "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-     "published": "2026-12-24T13:38:01Z",
+     "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+     "published": "2026-12-24T19:45:15Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24",
+     "label": "neutral",
+     "score": -0.001
+    },
+    {
+     "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+     "published": "2026-12-24T19:05:02Z",
      "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/",
      "label": "neutral",
      "score": 0.002
     },
     {
-     "title": "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here\u2019s What $100,000 in Each Did Over 10 Years",
-     "published": "2026-12-24T13:33:09Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/berkshire-hathaway-puts-60-of-its-stock-portfolio-in-just-4-companies-heres-what-100000-in-each-did-over-10-years/",
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+     "label": "positive",
+     "score": 0.947
+    },
+    {
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+     "published": "2026-12-24T18:26:07Z",
+     "source": "Reuters",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+     "label": "positive",
+     "score": 0.965
+    },
+    {
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "published": "2026-12-24T18:24:43Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+     "label": "positive",
+     "score": 0.958
+    },
+    {
+     "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+     "published": "2026-12-24T17:56:02Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/",
      "label": "neutral",
-     "score": 0.0
+     "score": 0.004
+    },
+    {
+     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+     "published": "2026-12-24T17:38:44Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
+     "label": "positive",
+     "score": 0.964
     }
    ]
   },
   "META": {
    "n": 10,
-   "avg_score": 0.204,
+   "avg_score": 0.36,
    "positive": 4,
-   "neutral": 4,
-   "negative": 2,
+   "neutral": 6,
+   "negative": 0,
    "headlines": [
     {
      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
@@ -1601,93 +1536,93 @@
      "score": 0.004
     },
     {
-     "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
-     "published": "2026-12-24T15:18:32Z",
+     "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+     "published": "2026-12-24T21:02:44Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+     "label": "neutral",
+     "score": 0.002
+    },
+    {
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+     "published": "2026-12-24T18:26:07Z",
      "source": "Reuters",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
      "label": "positive",
-     "score": 0.971
+     "score": 0.965
     },
     {
-     "title": "European Equities Rise in Thursday Trading; Altria, Japan Tobacco Extend Deadline for Imperial Brands Bid",
-     "published": "2026-12-24T14:59:10Z",
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "published": "2026-12-24T18:24:43Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+     "label": "positive",
+     "score": 0.958
+    },
+    {
+     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+     "published": "2026-12-24T17:38:44Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
+     "label": "positive",
+     "score": 0.964
+    },
+    {
+     "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+     "published": "2026-12-24T17:38:28Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
+     "label": "neutral",
+     "score": -0.005
+    },
+    {
+     "title": "Worrying News For Meta Stock Fans",
+     "published": "2026-12-24T17:37:40Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html",
+     "label": "neutral",
+     "score": -0.017
+    },
+    {
+     "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
+     "published": "2026-12-24T16:58:42Z",
      "source": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-rise-thursday-trading-145910646.html",
-     "label": "positive",
-     "score": 0.934
-    },
-    {
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "published": "2026-12-24T14:45:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
-     "label": "negative",
-     "score": -0.942
-    },
-    {
-     "title": "Rapid Consumer Adoption of Muse AI Assistant Eases Meta Platforms\u2019 (META) Profitability Concerns",
-     "published": "2026-12-24T14:40:06Z",
-     "source": "Insider Monkey",
-     "url": "https://finance.yahoo.com/technology/ai/articles/rapid-consumer-adoption-muse-ai-144006947.html",
-     "label": "positive",
-     "score": 0.815
-    },
-    {
-     "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
-     "published": "2026-12-24T14:33:47Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/prediction-the-biggest-stock-market-surprise-of-2027-could-be-amd/",
+     "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html",
      "label": "neutral",
-     "score": 0.001
+     "score": -0.001
     },
     {
-     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-     "published": "2026-12-24T14:29:49Z",
-     "source": "Reuters",
-     "url": "https://uk.finance.yahoo.com/news/dutch-court-orders-meta-halt-111537980.html",
-     "label": "neutral",
-     "score": -0.111
-    },
-    {
-     "title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
-     "published": "2026-12-24T14:22:24Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/ai-ate-the-buybacks-alphabet-and-meta-went-from-66-billion-to-zero/",
-     "label": "positive",
-     "score": 0.901
-    },
-    {
-     "title": "Dutch court bans Meta smart glasses sales over privacy and AI data concerns",
-     "published": "2026-12-24T14:06:54Z",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dutch-court-bans-meta-smart-140654495.html",
-     "label": "negative",
-     "score": -0.539
-    },
-    {
-     "title": "What Is Options Market Telling Us About Meta Stock?",
-     "published": "2026-12-24T13:40:05Z",
+     "title": "When Do I Have to Start Taking IRA Withdrawals?",
+     "published": "2026-12-24T16:55:24Z",
      "source": "Trefis",
-     "url": "https://www.trefis.com/stock/meta/articles/638270/what-is-options-market-telling-us-about-meta-stock/2026-12-24",
+     "url": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24",
      "label": "neutral",
-     "score": 0.002
+     "score": -0.0
+    },
+    {
+     "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
+     "published": "2026-12-24T16:54:12Z",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html",
+     "label": "positive",
+     "score": 0.728
     }
    ]
   },
   "TSLA": {
    "n": 10,
-   "avg_score": 0.177,
-   "positive": 2,
-   "neutral": 8,
+   "avg_score": 0.409,
+   "positive": 4,
+   "neutral": 6,
    "negative": 0,
    "headlines": [
     {
-     "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-     "published": "2026-12-24T15:13:57Z",
+     "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+     "published": "2026-12-24T16:01:48Z",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html",
-     "label": "positive",
-     "score": 0.818
+     "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html",
+     "label": "neutral",
+     "score": 0.38
     },
     {
      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
@@ -1696,6 +1631,14 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
      "label": "neutral",
      "score": 0.007
+    },
+    {
+     "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+     "published": "2026-12-24T15:13:57Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html",
+     "label": "positive",
+     "score": 0.818
     },
     {
      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
@@ -1714,151 +1657,191 @@
      "score": -0.001
     },
     {
-     "title": "Robinhood chief executive lands potential $17 billion pay package",
-     "published": "2026-12-24T15:16:00Z",
-     "source": "Proactive",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104087/robinhood-chief-executive-lands-potential-17-billion-pay-package-1104087.html",
-     "label": "neutral",
-     "score": 0.009
-    },
-    {
-     "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
-     "published": "2026-12-24T15:04:05Z",
+     "title": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+     "published": "2026-12-24T17:55:46Z",
      "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/a-major-breakthrough-could-change-the-future-of-tesla-stock/",
+     "url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/",
      "label": "positive",
-     "score": 0.925
+     "score": 0.951
     },
     {
-     "title": "Vlad Tenev\u2019s $17 Billion Robinhood Award Needs HOOD Stock at $834",
-     "published": "2026-12-24T14:52:44Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/vlad-tenevs-17-billion-robinhood-award-needs-hood-stock-at-834/",
+     "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
+     "published": "2026-12-24T17:38:34Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html",
      "label": "neutral",
-     "score": 0.001
+     "score": 0.0
     },
     {
-     "title": "Elon Musk Just Said He\u2019d Be \u2018Disappointed\u2019 if Solar Isn\u2019t in Volume Production Within 12 Months. Here\u2019s What It Means for a 65-Year-Old With $200,000 in Tesla",
-     "published": "2026-12-24T14:51:33Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-hed-be-disappointed-if-solar-isnt-in-volume-production-within-12-months-heres-what-it-means-for-a-65-year-old-with-200000-in-tesla/",
-     "label": "neutral",
-     "score": -0.001
+     "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
+     "published": "2026-12-24T17:38:30Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html",
+     "label": "positive",
+     "score": 0.968
     },
     {
-     "title": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal",
-     "published": "2026-12-24T14:36:32Z",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-vlad-tenev-could-143632844.html",
+     "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
+     "published": "2026-12-24T17:27:55Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html",
      "label": "neutral",
-     "score": 0.004
+     "score": -0.0
     },
     {
-     "title": "A Travis Kalanick Return \u201cCould Be Worth 15 Points\u201d in Uber Stock, per Josh Brown. Uber\u2019s Business Isn\u2019t the Problem",
-     "published": "2026-12-24T14:21:09Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/uber-stock-travis-kalanick-return-josh-brown?ref=yahoofinance&tlnk=yf-261224-v5wwvmg2",
-     "label": "neutral",
-     "score": 0.001
+     "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
+     "published": "2026-12-24T17:00:06Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24",
+     "label": "positive",
+     "score": 0.963
     }
    ]
   },
   "AVGO": {
    "n": 10,
-   "avg_score": 0.369,
-   "positive": 5,
-   "neutral": 5,
-   "negative": 0,
+   "avg_score": 0.14,
+   "positive": 2,
+   "neutral": 7,
+   "negative": 1,
    "headlines": [
     {
-     "title": "\u2018Obsolete in 15 Minutes,\u2019 Says Donald Trump of NVIDIA\u2019s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-     "published": "2026-12-24T14:53:52Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/obsolete-in-15-minutes-says-donald-trump-of-nvidias-blackwell-chips-the-stock-has-surged-15-in-a-week-as-he-pushes-back-on-a-chip-export-bill/",
-     "label": "positive",
-     "score": 0.972
-    },
-    {
-     "title": "What Is Broadcom No Longer Telling You?",
-     "published": "2026-12-24T14:41:40Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/avgo/articles/638289/what-is-broadcom-no-longer-telling-you/2026-12-24",
-     "label": "neutral",
-     "score": 0.001
-    },
-    {
-     "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-     "published": "2026-12-24T14:37:50Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/",
+     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+     "published": "2026-12-24T21:20:02Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
      "label": "neutral",
      "score": -0.001
     },
     {
-     "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
-     "published": "2026-12-24T14:08:05Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/",
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
      "label": "positive",
-     "score": 0.962
+     "score": 0.947
     },
     {
-     "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
-     "published": "2026-12-24T14:03:19Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/",
-     "label": "positive",
-     "score": 0.773
-    },
-    {
-     "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027",
-     "published": "2026-12-24T13:49:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/ai-infrastructure-sell-off-the-3-best-chip-stocks-to-buy-with-usd15-000-for-2027/",
-     "label": "neutral",
-     "score": 0.0
-    },
-    {
-     "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-     "published": "2026-12-24T13:38:01Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "Beyond the Santa Rally: 4 Large-Cap Stocks for the Long Term",
-     "published": "2026-12-24T13:06:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-santa-rally-4-large-130600381.html",
+     "title": "What Next For Coherent Stock After The Jump?",
+     "published": "2026-12-24T17:55:03Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24",
      "label": "neutral",
      "score": 0.001
     },
     {
-     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "published": "2026-12-24T13:00:00Z",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-     "label": "positive",
-     "score": 0.924
+     "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+     "published": "2026-12-24T17:40:05Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/",
+     "label": "neutral",
+     "score": -0.001
     },
     {
-     "title": "3 Funds With Semiconductor Exposure As AI Memory Costs Rise",
-     "published": "2026-12-24T12:09:36Z",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/3-funds-semiconductor-exposure-ai-120936350.html",
+     "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
+     "published": "2026-12-24T17:38:47Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html",
+     "label": "neutral",
+     "score": 0.029
+    },
+    {
+     "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+     "published": "2026-12-24T17:37:00Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html",
      "label": "positive",
-     "score": 0.06
+     "score": 0.731
+    },
+    {
+     "title": "Michael Burry Is Loading Up on Broadcom, \u201ca Natural Winner as Nvidia\u2019s Reign Fades.\u201d Is He Right?",
+     "published": "2026-12-24T17:20:14Z",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/michael-burry-is-loading-up-on-broadcom-a-natural-winner-as-nvidias-reign-fades-is-he-right?ref=yahoofinance&tlnk=yf-261224-5cvvcmg7",
+     "label": "neutral",
+     "score": 0.33
+    },
+    {
+     "title": "Nvidia Can \u201cDo 20 Bucks a Share in Earnings in 2028\u201d Without China, per Brad Gerstner. Time to Buy?",
+     "published": "2026-12-24T17:16:30Z",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/nvidia-can-do-20-bucks-a-share-in-earnings-in-2028-without-china-per-brad-gerstner-time-to-buy?ref=yahoofinance&tlnk=yf-261224-jr5rp5gh",
+     "label": "neutral",
+     "score": 0.009
+    },
+    {
+     "title": "Broadcom's Latest Upgrade Reveals an Overlooked Strength",
+     "published": "2026-12-24T16:48:21Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-latest-upgrade-reveals-overlooked-164821112.html",
+     "label": "negative",
+     "score": -0.647
+    },
+    {
+     "title": "$100,000 In ILCG Became $461,000. Could You Hold?",
+     "published": "2026-12-24T16:40:05Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/ilcg/articles/638351/100-000-in-ilcg-growth-etf-became-461-000-could-you-hold/2026-12-24",
+     "label": "neutral",
+     "score": -0.002
     }
    ]
   },
   "AMD": {
    "n": 10,
-   "avg_score": 0.279,
-   "positive": 4,
-   "neutral": 5,
+   "avg_score": 0.49,
+   "positive": 7,
+   "neutral": 2,
    "negative": 1,
    "headlines": [
+    {
+     "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+     "published": "2026-12-24T20:36:18Z",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
+     "label": "negative",
+     "score": -0.907
+    },
+    {
+     "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What\u2019s Left for Nvidia\u2019s Margins?",
+     "published": "2026-12-24T18:50:55Z",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4",
+     "label": "positive",
+     "score": 0.886
+    },
+    {
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "published": "2026-12-24T18:35:40Z",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+     "label": "positive",
+     "score": 0.947
+    },
+    {
+     "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+     "published": "2026-12-24T18:32:21Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
+     "label": "positive",
+     "score": 0.157
+    },
+    {
+     "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+     "published": "2026-12-24T17:57:00Z",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
+     "label": "positive",
+     "score": 0.916
+    },
+    {
+     "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+     "published": "2026-12-24T15:51:04Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
+     "label": "positive",
+     "score": 0.961
+    },
     {
      "title": "\u2018Obsolete in 15 Minutes,\u2019 Says Donald Trump of NVIDIA\u2019s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
      "published": "2026-12-24T14:53:52Z",
@@ -1890,64 +1873,48 @@
      "url": "https://247wallst.com/investing/2026/12/24/prediction-the-biggest-stock-market-surprise-of-2027-could-be-amd/",
      "label": "neutral",
      "score": 0.001
-    },
-    {
-     "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
-     "published": "2026-12-24T14:30:30Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24",
-     "label": "neutral",
-     "score": -0.005
-    },
-    {
-     "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
-     "published": "2026-12-24T14:08:05Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/",
-     "label": "positive",
-     "score": 0.962
-    },
-    {
-     "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
-     "published": "2026-12-24T14:03:19Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/",
-     "label": "positive",
-     "score": 0.773
-    },
-    {
-     "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-     "published": "2026-12-24T13:38:01Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "AMD's $26.4 Billion Data Center Business Faces Supply Risks",
-     "published": "2026-12-24T13:33:20Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/amds-26-4-billion-data-133320298.html",
-     "label": "negative",
-     "score": -0.884
-    },
-    {
-     "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-     "published": "2026-12-24T13:14:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html",
-     "label": "neutral",
-     "score": 0.002
     }
    ]
   },
   "NFLX": {
    "n": 10,
-   "avg_score": 0.357,
-   "positive": 4,
-   "neutral": 6,
-   "negative": 0,
+   "avg_score": 0.091,
+   "positive": 2,
+   "neutral": 7,
+   "negative": 1,
    "headlines": [
+    {
+     "title": "Everything that's gone wrong for Netflix this year",
+     "published": "2026-12-24T16:51:03Z",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
+     "label": "neutral",
+     "score": -0.006
+    },
+    {
+     "title": "Is Netflix Stock Cheap Right Now?",
+     "published": "2026-12-24T20:11:01Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/",
+     "label": "neutral",
+     "score": 0.001
+    },
+    {
+     "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+     "published": "2026-12-24T17:33:00Z",
+     "source": "TheStreet",
+     "url": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington",
+     "label": "neutral",
+     "score": 0.076
+    },
+    {
+     "title": "What Can Make Netflix Stock A Buy?",
+     "published": "2026-12-24T16:30:16Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24",
+     "label": "neutral",
+     "score": 0.003
+    },
     {
      "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
      "published": "2026-12-24T12:54:10Z",
@@ -1955,6 +1922,14 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
      "label": "neutral",
      "score": -0.001
+    },
+    {
+     "title": "The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?",
+     "published": "2026-12-24T12:23:08Z",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/the-trade-desk-lost-59-in-2026-while-amazon-gained-20-5-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261224-f4vxc83h",
+     "label": "negative",
+     "score": -0.935
     },
     {
      "title": "The S&P 500\u2019s Best Stock Rarely Repeats. Here\u2019s What History Says About Moderna in 2027.",
@@ -1987,55 +1962,15 @@
      "url": "https://www.fool.com/investing/2026/12/24/4-reasons-netflix-could-be-a-big-winner-in-2027/",
      "label": "positive",
      "score": 0.817
-    },
-    {
-     "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
-     "published": "2026-12-23T20:17:00Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html",
-     "label": "positive",
-     "score": 0.947
-    },
-    {
-     "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
-     "published": "2026-12-23T18:46:18Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html",
-     "label": "neutral",
-     "score": 0.003
-    },
-    {
-     "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
-     "published": "2026-12-23T18:33:43Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/",
-     "label": "positive",
-     "score": 0.829
-    },
-    {
-     "title": "The Next Big Stock Market Winner May Not Be Who You Think",
-     "published": "2026-12-23T17:04:10Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/",
-     "label": "neutral",
-     "score": -0.0
-    },
-    {
-     "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now?",
-     "published": "2026-12-23T13:38:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/disney-vs-netflix-streaming-stock-133800309.html",
-     "label": "neutral",
-     "score": 0.022
     }
    ]
   },
   "JPM": {
    "n": 10,
-   "avg_score": -0.076,
-   "positive": 1,
+   "avg_score": 0.114,
+   "positive": 2,
    "neutral": 6,
-   "negative": 3,
+   "negative": 2,
    "headlines": [
     {
      "title": "Former CFTC Chair: Nothing you do with money is private anymore",
@@ -2054,6 +1989,14 @@
      "score": -0.803
     },
     {
+     "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
+     "published": "2026-12-24T14:29:00Z",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
+     "label": "positive",
+     "score": 0.969
+    },
+    {
      "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?",
      "published": "2026-12-24T14:27:00Z",
      "source": "Zacks",
@@ -2070,12 +2013,28 @@
      "score": 0.002
     },
     {
+     "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
+     "published": "2026-12-24T13:15:16Z",
+     "source": "Barchart",
+     "url": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now",
+     "label": "neutral",
+     "score": -0.001
+    },
+    {
      "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
      "published": "2026-12-24T13:10:00Z",
      "source": "MarketBeat",
      "url": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance",
      "label": "neutral",
      "score": 0.041
+    },
+    {
+     "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
+     "published": "2026-12-24T12:44:33Z",
+     "source": "Barchart",
+     "url": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027",
+     "label": "neutral",
+     "score": 0.002
     },
     {
      "title": "Should JPMorgan BetaBuilders U.S. Small Cap Equity ETF (BBSC) Be on Your Investing Radar?",
@@ -2092,40 +2051,24 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-linked-rising-rate-001508568.html",
      "label": "positive",
      "score": 0.968
-    },
-    {
-     "title": "DraftKings Is Down Nearly 50% This Year and Jim Cramer Doesn\u2019t Even Expect a Bounce",
-     "published": "2026-12-23T22:07:03Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/draftkings-is-down-nearly-50-this-year-and-jim-cramer-doesnt-even-expect-a-bounce/",
-     "label": "negative",
-     "score": -0.932
-    },
-    {
-     "title": "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million",
-     "published": "2026-12-23T20:55:08Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/personal-finance/2026/12/23/at-93-she-took-on-jpmorgan-over-trades-in-her-80-million-account-her-brokers-were-her-own-grandsons-arbitrators-awarded-her-about-19-million/",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
-     "published": "2026-12-23T18:33:42Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/energy/articles/citi-hsbc-jpmorgan-back-1-183342678.html",
-     "label": "neutral",
-     "score": 0.004
     }
    ]
   },
   "UNH": {
    "n": 10,
-   "avg_score": -0.076,
+   "avg_score": -0.077,
    "positive": 1,
    "neutral": 7,
    "negative": 2,
    "headlines": [
+    {
+     "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+     "published": "2026-12-24T15:27:00Z",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html",
+     "label": "neutral",
+     "score": -0.002
+    },
     {
      "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
      "published": "2026-12-23T23:32:27Z",
@@ -2197,24 +2140,40 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-strongest-net-order-143818676.html",
      "label": "positive",
      "score": 0.973
-    },
-    {
-     "title": "Adobe (ADBE): Freemium User Expansion Positions Platform for Long-Term Monetization Conversion",
-     "published": "2026-12-22T14:32:29Z",
-     "source": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-freemium-user-expansion-143229437.html",
-     "label": "neutral",
-     "score": 0.002
     }
    ]
   },
   "LLY": {
    "n": 10,
-   "avg_score": 0.218,
-   "positive": 3,
-   "neutral": 7,
+   "avg_score": 0.129,
+   "positive": 2,
+   "neutral": 8,
    "negative": 0,
    "headlines": [
+    {
+     "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+     "published": "2026-12-24T18:32:21Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/",
+     "label": "positive",
+     "score": 0.157
+    },
+    {
+     "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+     "published": "2026-12-24T18:03:19Z",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8",
+     "label": "neutral",
+     "score": 0.124
+    },
+    {
+     "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+     "published": "2026-12-24T17:38:18Z",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html",
+     "label": "neutral",
+     "score": -0.0
+    },
     {
      "title": "Beyond the Santa Rally: 4 Large-Cap Stocks for the Long Term",
      "published": "2026-12-24T13:06:00Z",
@@ -2270,40 +2229,24 @@
      "url": "https://www.fool.com/investing/2026/12/23/is-abbvie-the-next-big-weight-loss-stock/",
      "label": "neutral",
      "score": 0.004
-    },
-    {
-     "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-     "published": "2026-12-23T21:32:56Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-     "label": "neutral",
-     "score": 0.002
-    },
-    {
-     "title": "After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year",
-     "published": "2026-12-23T20:10:00Z",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/articles/after-a-28-sell-off-viking-therapeutics-faces-a-make-or-break-year/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "label": "positive",
-     "score": 0.736
-    },
-    {
-     "title": "What Eli Lilly's Worst Falls Did to $500,000",
-     "published": "2026-12-23T17:50:12Z",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/lly/articles/638168/what-eli-lilly-s-worst-falls-did-to-500-000/2026-12-23",
-     "label": "positive",
-     "score": 0.434
     }
    ]
   },
   "XOM": {
    "n": 10,
-   "avg_score": 0.04,
+   "avg_score": 0.125,
    "positive": 2,
    "neutral": 7,
    "negative": 1,
    "headlines": [
+    {
+     "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+     "published": "2026-12-24T17:13:25Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/",
+     "label": "positive",
+     "score": 0.967
+    },
     {
      "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
      "published": "2026-12-24T14:14:00Z",
@@ -2375,24 +2318,32 @@
      "url": "https://247wallst.com/investing/etf/2026/12/22/your-2026-rmd-is-due-dec-31-and-missing-it-costs-25-these-2-etfs-are-where-the-money-goes-after-it-lands/",
      "label": "neutral",
      "score": 0.0
-    },
-    {
-     "title": "Goldman Sachs Sees Oil Prices Defying Wall Street",
-     "published": "2026-12-22T16:33:03Z",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-oil-prices-163303775.html",
-     "label": "positive",
-     "score": 0.118
     }
    ]
   },
   "COST": {
    "n": 10,
-   "avg_score": -0.037,
-   "positive": 2,
-   "neutral": 5,
+   "avg_score": 0.105,
+   "positive": 3,
+   "neutral": 4,
    "negative": 3,
    "headlines": [
+    {
+     "title": "Costco gives members a whole new way to shop",
+     "published": "2026-12-24T19:07:00Z",
+     "source": "TheStreet",
+     "url": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
+     "label": "neutral",
+     "score": 0.073
+    },
+    {
+     "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
+     "published": "2026-12-24T17:00:06Z",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24",
+     "label": "positive",
+     "score": 0.963
+    },
     {
      "title": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
      "published": "2026-12-24T13:21:00Z",
@@ -2456,22 +2407,6 @@
      "url": "https://www.thestreet.com/retail/costco-is-bringing-lower-prices-to-popular-items-in-2027",
      "label": "negative",
      "score": -0.85
-    },
-    {
-     "title": "Sam's Club quietly drops a discount many members counted on",
-     "published": "2026-12-23T17:32:08Z",
-     "source": "TheStreet",
-     "url": "https://www.thestreet.com/retail/sams-club-gives-up-its-biggest-edge-over-costco",
-     "label": "neutral",
-     "score": -0.391
-    },
-    {
-     "title": "COST Sees 90% Global Renewal Rate as Member Loyalty Holds Firm",
-     "published": "2026-12-23T14:51:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cost-sees-90-global-renewal-145100353.html",
-     "label": "neutral",
-     "score": 0.007
     }
    ]
   }
