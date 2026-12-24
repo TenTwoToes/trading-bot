@@ -12,7 +12,10 @@ Prints one line per text: label, confidence, score (P(pos) - P(neg)), text.
 import json, math, os, sys
 import numpy as np
 from safetensors.numpy import load_file
-from tokenizers import BertWordPieceTokenizer
+try:
+    from tokenizers import BertWordPieceTokenizer
+except ImportError:  # newer tokenizers releases moved it
+    from tokenizers.implementations import BertWordPieceTokenizer
 
 LABELS = ["negative", "neutral", "positive"]
 

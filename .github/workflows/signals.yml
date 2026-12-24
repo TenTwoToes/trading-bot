@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install yfinance pandas numpy safetensors tokenizers
+      - run: pip install yfinance pandas numpy safetensors "tokenizers==0.23.3"
       - run: python scripts/quotes.py
       - run: python scripts/signals.py
       - name: Check out the private BERT model
