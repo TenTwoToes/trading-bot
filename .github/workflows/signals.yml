@@ -3,9 +3,13 @@ name: Quotes, signals and sentiment
 on:
   schedule:
     # Before each trading check-in (8:20am, 12:20pm, 3:20pm ET). GitHub can start these 5 to 20 minutes late.
-    - cron: "45 12 * * 1-5"   # 7:45am ET (winter)
-    - cron: "45 16 * * 1-5"   # 11:45am ET
-    - cron: "45 19 * * 1-5"   # 2:45pm ET
+    # Two tries before each run, because GitHub sometimes skips or delays scheduled runs.
+    - cron: "40 12 * * 1-5"   # 7:40am ET (winter)
+    - cron: "2 13 * * 1-5"    # 8:02am ET
+    - cron: "40 16 * * 1-5"   # 11:40am ET
+    - cron: "2 17 * * 1-5"    # 12:02pm ET
+    - cron: "40 19 * * 1-5"   # 2:40pm ET
+    - cron: "2 20 * * 1-5"    # 3:02pm ET
   workflow_dispatch:
   push:
     branches: [main]
