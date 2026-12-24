@@ -1,0 +1,225 @@
+{
+ "generated_at": "2026-12-24T04:23:57+00:00",
+ "as_of": "2026-12-23",
+ "uses_live_quote_for_today": false,
+ "rules": "Same rules as scripts/backtest.py. See results/backtest.json for how each did since 2005.",
+ "trend_filter": {
+  "by_index": {
+   "SPY": {
+    "price": 734.44,
+    "sma200": 732.49,
+    "pct_above_sma200": 0.27,
+    "uptrend": true
+   },
+   "QQQ": {
+    "price": 677.26,
+    "sma200": 686.25,
+    "pct_above_sma200": -1.31,
+    "uptrend": false
+   },
+   "IWM": {
+    "price": 266.77,
+    "sma200": 278.52,
+    "pct_above_sma200": -4.22,
+    "uptrend": false
+   }
+  },
+  "signal": "hold SPY"
+ },
+ "sector_momentum": {
+  "ranking_6m_pct": {
+   "XLV": 16.41,
+   "XLE": 15.21,
+   "XLP": 7.04,
+   "XLY": 4.92,
+   "XLF": 4.65,
+   "XLB": -3.65,
+   "XLU": -3.98,
+   "XLI": -7.9,
+   "XLK": -9.38
+  },
+  "top3": [
+   "XLV",
+   "XLE",
+   "XLP"
+  ],
+  "note": "Backtest rebalances at month end. Mid-month changes in the top 3 are a heads-up, not a trade."
+ },
+ "dual_momentum": {
+  "returns_12m_pct": {
+   "SPY": 8.43,
+   "QQQ": 9.94,
+   "IWM": 6.34,
+   "SHY": 1.61
+  },
+  "pick": "QQQ"
+ },
+ "mean_reversion": {
+  "SPY": {
+   "price": 734.44,
+   "rsi2": 85.7,
+   "sma5": 727.76,
+   "sma200": 732.49,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "QQQ": {
+   "price": 677.26,
+   "rsi2": 72.1,
+   "sma5": 673.48,
+   "sma200": 686.25,
+   "above_sma200": false,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "IWM": {
+   "price": 266.77,
+   "rsi2": 65.5,
+   "sma5": 266.33,
+   "sma200": 278.52,
+   "above_sma200": false,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLK": {
+   "price": 166.81,
+   "rsi2": 62.3,
+   "sma5": 166.68,
+   "sma200": 173.09,
+   "above_sma200": false,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLF": {
+   "price": 55.52,
+   "rsi2": 96.6,
+   "sma5": 54.89,
+   "sma200": 54.01,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLV": {
+   "price": 179.76,
+   "rsi2": 96.9,
+   "sma5": 178.15,
+   "sma200": 162.27,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLE": {
+   "price": 61.54,
+   "rsi2": 96.4,
+   "sma5": 60.3,
+   "sma200": 59.59,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLI": {
+   "price": 168.57,
+   "rsi2": 93.0,
+   "sma5": 166.06,
+   "sma200": 171.31,
+   "above_sma200": false,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLY": {
+   "price": 118.39,
+   "rsi2": 95.9,
+   "sma5": 117.3,
+   "sma200": 114.96,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLP": {
+   "price": 88.37,
+   "rsi2": 76.7,
+   "sma5": 87.8,
+   "sma200": 83.86,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLU": {
+   "price": 43.35,
+   "rsi2": 98.1,
+   "sma5": 42.85,
+   "sma200": 43.33,
+   "above_sma200": true,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  },
+  "XLB": {
+   "price": 49.31,
+   "rsi2": 95.4,
+   "sma5": 48.74,
+   "sma200": 50.37,
+   "above_sma200": false,
+   "dip_trade_open": false,
+   "entered": null,
+   "note": "no dip signal"
+  }
+ },
+ "cake_target_weights": {
+  "SPY": 0.3333,
+  "CASH": 0.3333,
+  "XLV": 0.1111,
+  "XLE": 0.1111,
+  "XLP": 0.1111
+ },
+ "cake_note": "The cake = 1/3 trend filter + 1/3 sector momentum (top 3, 1/9 each) + 1/3 SPY dip-buy sleeve (cash when no dip). In the backtest it had the best risk-adjusted return and about half SPY's worst drop, but a lower raw return than buy-and-hold SPY.",
+ "backtest_summary": [
+  {
+   "strategy": "Buy & hold SPY",
+   "test_cagr_pct": 14.47,
+   "test_sharpe": 0.83,
+   "test_max_drawdown_pct": -33.72
+  },
+  {
+   "strategy": "Trend filter (SPY 200-day)",
+   "test_cagr_pct": 10.44,
+   "test_sharpe": 0.88,
+   "test_max_drawdown_pct": -22.63
+  },
+  {
+   "strategy": "Sector momentum (top 3 of 9)",
+   "test_cagr_pct": 10.49,
+   "test_sharpe": 0.64,
+   "test_max_drawdown_pct": -31.38
+  },
+  {
+   "strategy": "Dual momentum (SPY/QQQ/IWM vs bonds)",
+   "test_cagr_pct": 9.2,
+   "test_sharpe": 0.53,
+   "test_max_drawdown_pct": -33.6
+  },
+  {
+   "strategy": "Mean reversion (RSI-2 dip buy)",
+   "test_cagr_pct": 3.99,
+   "test_sharpe": 0.63,
+   "test_max_drawdown_pct": -12.29
+  },
+  {
+   "strategy": "The cake (equal mix of 3)",
+   "test_cagr_pct": 8.64,
+   "test_sharpe": 0.86,
+   "test_max_drawdown_pct": -17.78
+  }
+ ]
+}

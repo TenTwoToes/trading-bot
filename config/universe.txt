@@ -24,3 +24,24 @@ GLD
 # Inverse (bearish) ETFs
 SH
 PSQ
+# Leveraged index ETFs (allowed in challenge 2)
+TQQQ
+SQQQ
+SSO
+SDS
+# Large-cap stocks
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+TSLA
+AVGO
+AMD
+NFLX
+JPM
+UNH
+LLY
+XOM
+COST

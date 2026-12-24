@@ -1,0 +1,57 @@
+name: Quotes, signals and sentiment
+
+on:
+  schedule:
+    # Before each trading check-in (8:20am, 12:20pm, 3:20pm ET). GitHub can start these 5 to 20 minutes late.
+    - cron: "45 12 * * 1-5"   # 7:45am ET (winter)
+    - cron: "45 16 * * 1-5"   # 11:45am ET
+    - cron: "45 19 * * 1-5"   # 2:45pm ET
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/quotes.py"
+      - "scripts/signals.py"
+      - "scripts/sentiment.py"
+      - ".github/workflows/signals.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  signals:
+    runs-on: ubuntu-latest
+    env:
+      HAS_BERT_TOKEN: ${{ secrets.BERT_REPO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas numpy safetensors tokenizers
+      - run: python scripts/quotes.py
+      - run: python scripts/signals.py
+      - name: Check out the private BERT model
+        if: env.HAS_BERT_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: TenTwoToes/nlp-bert-model
+          token: ${{ secrets.BERT_REPO_TOKEN }}
+          path: bert-model
+      - name: Score headlines
+        run: |
+          if [ -f bert-model/model/config.json ]; then python scripts/sentiment.py bert-model/model; else python scripts/sentiment.py; fi
+      - name: Commit
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add data/quotes data/signals data/sentiment
+          if git diff --cached --quiet; then echo "No changes"; else
+            git commit -m "Quotes, signals and sentiment $(date -u +%FT%H:%MZ)"
+            git pull --rebase origin main
+            git push
+          fi
