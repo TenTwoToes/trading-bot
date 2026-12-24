@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-24T21:46:52+00:00",
+ "generated_at": "2026-12-24T23:45:05+00:00",
  "as_of": "2026-12-24",
  "uses_live_quote_for_today": true,
  "rules": "Same rules as scripts/backtest.py. See results/backtest.json for how each did since 2005.",
  "trend_filter": {
   "by_index": {
    "SPY": {
-    "price": 739.66,
+    "price": 739.84,
     "sma200": 732.85,
-    "pct_above_sma200": 0.93,
+    "pct_above_sma200": 0.95,
     "uptrend": true
    },
    "QQQ": {
-    "price": 679.57,
+    "price": 679.75,
     "sma200": 686.62,
-    "pct_above_sma200": -1.03,
+    "pct_above_sma200": -1.0,
     "uptrend": false
    },
    "IWM": {
-    "price": 267.77,
-    "sma200": 278.6,
-    "pct_above_sma200": -3.89,
+    "price": 268.1,
+    "sma200": 278.61,
+    "pct_above_sma200": -3.77,
     "uptrend": false
    }
   },
@@ -31,12 +31,12 @@
    "XLE": 16.76,
    "XLV": 14.32,
    "XLP": 6.96,
-   "XLF": 5.65,
+   "XLF": 5.73,
    "XLY": 4.34,
    "XLB": -2.38,
-   "XLU": -4.13,
-   "XLI": -5.81,
-   "XLK": -7.4
+   "XLU": -3.99,
+   "XLI": -5.86,
+   "XLK": -7.45
   },
   "top3": [
    "XLE",
@@ -47,18 +47,18 @@
  },
  "dual_momentum": {
   "returns_12m_pct": {
-   "SPY": 8.71,
-   "QQQ": 9.8,
-   "IWM": 7.38,
+   "SPY": 8.73,
+   "QQQ": 9.83,
+   "IWM": 7.51,
    "SHY": 1.74
   },
   "pick": "QQQ"
  },
  "mean_reversion": {
   "SPY": {
-   "price": 739.66,
-   "rsi2": 92.5,
-   "sma5": 732.33,
+   "price": 739.84,
+   "rsi2": 92.6,
+   "sma5": 732.37,
    "sma200": 732.85,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -66,9 +66,9 @@
    "note": "no dip signal"
   },
   "QQQ": {
-   "price": 679.57,
-   "rsi2": 78.2,
-   "sma5": 676.15,
+   "price": 679.75,
+   "rsi2": 78.6,
+   "sma5": 676.18,
    "sma200": 686.62,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -76,19 +76,19 @@
    "note": "no dip signal"
   },
   "IWM": {
-   "price": 267.77,
-   "rsi2": 78.8,
-   "sma5": 266.9,
-   "sma200": 278.6,
+   "price": 268.1,
+   "rsi2": 81.2,
+   "sma5": 266.97,
+   "sma200": 278.61,
    "above_sma200": false,
    "dip_trade_open": false,
    "entered": null,
    "note": "no dip signal"
   },
   "XLK": {
-   "price": 167.25,
-   "rsi2": 67.7,
-   "sma5": 167.08,
+   "price": 167.16,
+   "rsi2": 66.7,
+   "sma5": 167.06,
    "sma200": 173.23,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -96,9 +96,9 @@
    "note": "no dip signal"
   },
   "XLF": {
-   "price": 56.18,
-   "rsi2": 98.8,
-   "sma5": 55.32,
+   "price": 56.22,
+   "rsi2": 98.9,
+   "sma5": 55.33,
    "sma200": 54.05,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -126,9 +126,9 @@
    "note": "no dip signal"
   },
   "XLI": {
-   "price": 169.65,
-   "rsi2": 95.8,
-   "sma5": 167.37,
+   "price": 169.57,
+   "rsi2": 95.7,
+   "sma5": 167.35,
    "sma200": 171.32,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -156,9 +156,9 @@
    "note": "no dip signal"
   },
   "XLU": {
-   "price": 43.61,
-   "rsi2": 99.0,
-   "sma5": 43.1,
+   "price": 43.67,
+   "rsi2": 99.1,
+   "sma5": 43.11,
    "sma200": 43.33,
    "above_sma200": true,
    "dip_trade_open": false,
