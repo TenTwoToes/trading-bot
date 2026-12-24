@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:39:23+00:00",
+ "generated_at": "2026-12-24T06:33:41+00:00",
  "as_of": "2026-12-23",
  "uses_live_quote_for_today": false,
  "rules": "Same rules as scripts/backtest.py. See results/backtest.json for how each did since 2005.",
@@ -184,6 +184,24 @@
   "XLP": 0.1111
  },
  "cake_note": "The cake = 1/3 trend filter + 1/3 sector momentum (top 3, 1/9 each) + 1/3 SPY dip-buy sleeve (cash when no dip). In the backtest it had the best risk-adjusted return and about half SPY's worst drop, but a lower raw return than buy-and-hold SPY.",
+ "playbook": {
+  "vol_target": {
+   "qqq_vol20_pct": 29.5,
+   "target_pct": 18.0,
+   "scale": 0.61,
+   "max_leveraged_pct_of_equity": 18.3,
+   "rule": "Total in 2x/3x ETFs (TQQQ, SSO, QLD, UPRO and similar) stays at or under max_leveraged_pct_of_equity. Backtest 2005 on: Sharpe 0.85 vs 0.72, worst 8 sessions -9.8% vs -20.3%."
+  },
+  "calendar": {
+   "session_date": "2026-12-24",
+   "pre_holiday_session": true,
+   "last_session_of_year": false,
+   "turn_of_month_window": false,
+   "santa_window": true
+  },
+  "overnight_rule": "Most index gains since 2010 came overnight (SPY close to open +334% vs open to close +105%). Prefer buying in the LATE run and holding through the close. Avoid same-day round trips.",
+  "notes": "Full evidence in brain/Playbook.md and results/research.json."
+ },
  "backtest_summary": [
   {
    "strategy": "Buy & hold SPY",
