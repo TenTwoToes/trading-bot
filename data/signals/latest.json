@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:28:13+00:00",
+ "generated_at": "2026-12-24T04:39:23+00:00",
  "as_of": "2026-12-23",
  "uses_live_quote_for_today": false,
  "rules": "Same rules as scripts/backtest.py. See results/backtest.json for how each did since 2005.",
