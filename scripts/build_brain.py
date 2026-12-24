@@ -357,8 +357,8 @@ note("", "Home", ["hub"],
      "Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].\n\n"
      "- Layers: [[Quant layer]], [[Second brain layer]], [[Sentiment layer]], [[Research layer]], [[Risk layer]]\n"
      "- Concepts: [[Calendar effects]], [[Volatility targeting]], [[Overnight drift]], [[Time-series momentum]], [[Publication decay]]\n"
-     "- Evidence: [[Strategy lab]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n\n"
-     "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers.",
+     "- Evidence: [[Strategy lab]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
+     "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers, blue challenges, pink Q&A.",
      [])
 
 # ---------------------------------------------------------------- Obsidian config
@@ -413,18 +413,24 @@ def canvas():
 
 
 def main():
+    # Rebuild the generated folders only. Q&A and Sessions hold notes written from Robert's chats, so keep them.
+    KEEP = {"Q&A", "Sessions", ".obsidian"}
     if OUT.exists():
-        shutil.rmtree(OUT)
+        for child in OUT.iterdir():
+            if child.name in KEEP:
+                continue
+            shutil.rmtree(child) if child.is_dir() else child.unlink()
     for path, text in notes.items():
         p = OUT / path
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(text)
     (OUT / "Map.canvas").write_text(json.dumps(canvas(), indent=1))
     (OUT / ".obsidian").mkdir(exist_ok=True)
+    GRAPH["colorGroups"].append({"query": "path:Q&A", "color": {"a": 1, "rgb": 16738740}})  # pink
     (OUT / ".obsidian" / "graph.json").write_text(json.dumps(GRAPH, indent=2))
     (OUT / ".obsidian" / "app.json").write_text(json.dumps({"alwaysUpdateLinks": True}, indent=2))
     # sanity: every link resolves
-    names = {pathlib.Path(k).stem for k in notes}
+    names = {pathlib.Path(k).stem for k in notes} | {p.stem for p in (OUT / "Q&A").glob("*.md")}
     import re
     missing = sorted({m for t in notes.values() for m in re.findall(r"\[\[([^\]]+)\]\]", t) if m not in names})
     print(len(notes), "notes,", sum(t.count("[[") for t in notes.values()), "links, unresolved:", missing)

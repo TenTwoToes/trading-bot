@@ -55,6 +55,13 @@
         "a": 1,
         "rgb": 6583551
       }
+    },
+    {
+      "query": "path:Q&A",
+      "color": {
+        "a": 1,
+        "rgb": 16738740
+      }
     }
   ],
   "collapse-display": false,
