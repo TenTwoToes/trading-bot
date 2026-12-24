@@ -1,0 +1,72 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Papers",
+      "color": {
+        "a": 1,
+        "rgb": 15095644
+      }
+    },
+    {
+      "query": "path:Rules",
+      "color": {
+        "a": 1,
+        "rgb": 4508800
+      }
+    },
+    {
+      "query": "path:Backtests",
+      "color": {
+        "a": 1,
+        "rgb": 15259755
+      }
+    },
+    {
+      "query": "path:Concepts",
+      "color": {
+        "a": 1,
+        "rgb": 10053375
+      }
+    },
+    {
+      "query": "path:Tickers",
+      "color": {
+        "a": 1,
+        "rgb": 2346738
+      }
+    },
+    {
+      "query": "path:Layers",
+      "color": {
+        "a": 1,
+        "rgb": 16031806
+      }
+    },
+    {
+      "query": "path:Challenges",
+      "color": {
+        "a": 1,
+        "rgb": 6583551
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": false
+}

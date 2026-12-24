@@ -61,6 +61,51 @@ def dip_state(s):
                      else "hold, exit when price closes above its 5-day average" if inpos else "no dip signal")}
 
 
+NYSE_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+                 "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
+
+
+def next_sessions(day, n):
+    out, d = [], day
+    while len(out) < n:
+        d = d + pd.Timedelta(days=1)
+        if d.weekday() < 5 and str(d.date()) not in NYSE_HOLIDAYS:
+            out.append(d)
+    return out
+
+
+def playbook(px, last):
+    """Second-brain rules that passed the research backtests (scripts/research_tests.py, brain/Playbook.md)."""
+    q = px["QQQ"].dropna().pct_change().dropna()
+    vol20 = float(q.tail(20).std() * np.sqrt(252))
+    scale = min(1.0, 0.18 / vol20)
+    today = pd.Timestamp(dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date())
+    day = today if today.weekday() < 5 and str(today.date()) not in NYSE_HOLIDAYS else last
+    nxt = next_sessions(day, 6)
+    month_sessions = [d for d in pd.bdate_range(day.replace(day=1), day) if str(d.date()) not in NYSE_HOLIDAYS]
+    pos_in_month = len(month_sessions)  # 1 = first session of the month
+    last_of_month = nxt[0].month != day.month
+    holiday_tomorrow = (day + pd.Timedelta(days=1)).weekday() < 5 and str((day + pd.Timedelta(days=1)).date()) in NYSE_HOLIDAYS
+    flags = {
+        "session_date": str(day.date()),
+        "pre_holiday_session": bool(holiday_tomorrow),
+        "last_session_of_year": bool(last_of_month and day.month == 12),
+        "turn_of_month_window": bool(last_of_month or pos_in_month <= 3),
+        "santa_window": bool((day.month == 12 and len([d for d in nxt if d.month == 12]) <= 4)
+                             or (day.month == 1 and pos_in_month <= 2)),
+    }
+    return {
+        "vol_target": {"qqq_vol20_pct": round(vol20 * 100, 1), "target_pct": 18.0, "scale": round(scale, 2),
+                       "max_leveraged_pct_of_equity": round(30 * scale, 1),
+                       "rule": "Total in 2x/3x ETFs (TQQQ, SSO, QLD, UPRO and similar) stays at or under max_leveraged_pct_of_equity. "
+                               "Backtest 2005 on: Sharpe 0.85 vs 0.72, worst 8 sessions -9.8% vs -20.3%."},
+        "calendar": flags,
+        "overnight_rule": "Most index gains since 2010 came overnight (SPY close to open +334% vs open to close +105%). "
+                          "Prefer buying in the LATE run and holding through the close. Avoid same-day round trips.",
+        "notes": "Full evidence in brain/Playbook.md and results/research.json.",
+    }
+
+
 def main():
     px, live = load()
     last = px.index[-1]
@@ -102,6 +147,8 @@ def main():
     out["cake_note"] = ("The cake = 1/3 trend filter + 1/3 sector momentum (top 3, 1/9 each) + 1/3 SPY dip-buy sleeve "
                         "(cash when no dip). In the backtest it had the best risk-adjusted return and about half SPY's worst drop, "
                         "but a lower raw return than buy-and-hold SPY.")
+
+    out["playbook"] = playbook(px, last)
 
     bt = ROOT / "results" / "backtest.json"
     if bt.exists():

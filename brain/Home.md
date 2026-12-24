@@ -1,0 +1,13 @@
+---
+tags: [hub]
+---
+# Home
+
+Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].
+
+- Layers: [[Quant layer]], [[Second brain layer]], [[Sentiment layer]], [[Research layer]], [[Risk layer]]
+- Concepts: [[Calendar effects]], [[Volatility targeting]], [[Overnight drift]], [[Time-series momentum]], [[Publication decay]]
+- Evidence: [[Strategy lab]]
+- Challenges: [[Challenge 1]], [[Challenge 2]]
+
+Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers.
