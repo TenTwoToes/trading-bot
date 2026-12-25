@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:37:05+00:00",
+ "generated_at": "2026-12-25T21:47:43+00:00",
  "note": "Delayed quotes from Yahoo via yfinance, including pre/post-market. 'prev_close' is the last regular-session close.",
  "quotes": {
   "SPY": {
