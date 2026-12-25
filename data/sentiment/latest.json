@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:33:16+00:00",
+ "generated_at": "2026-12-25T23:51:03+00:00",
  "model": "NLP_BERT_Model (Robert's fine-tuned BERT, labels negative/neutral/positive)",
  "model_loaded": true,
  "max_headline_age_hours": 72,
@@ -795,6 +795,14 @@
    "negative": 3,
    "headlines": [
     {
+     "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
+     "published": "2026-12-25T23:38:00Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/",
+     "label": "neutral",
+     "score": 0.007
+    },
+    {
      "title": "Gold Is Heading for Its Worst Year Since 2013\u20142 Ways to Play It in 2027",
      "published": "2026-12-25T15:20:00Z",
      "source": "MarketBeat",
@@ -865,14 +873,6 @@
      "url": "https://247wallst.com/personal-finance/2026/12/22/his-late-mother-paid-about-7679-for-30-gold-krugerrands-in-2001-her-61-year-old-son-found-them-in-her-sewing-box-worth-109730-and-the-gain-from-her-lifetime-will-never-be-taxed/",
      "label": "neutral",
      "score": 0.009
-    },
-    {
-     "title": "She Bought $100,000 of Agnico Eagle Gold Stock in 2016 at Age 60. Now 70, the Shares Are Worth About $620,900 and Her Dividend Checks Are Five Times Bigger",
-     "published": "2026-12-22T23:47:00Z",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/personal-finance/2026/12/22/she-bought-100000-of-agnico-eagle-gold-stock-in-2016-at-age-60-now-70-the-shares-are-worth-about-620900-and-her-dividend-checks-are-five-times-bigger/",
-     "label": "neutral",
-     "score": 0.008
     }
    ]
   },
