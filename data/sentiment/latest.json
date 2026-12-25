@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:48:00+00:00",
+ "generated_at": "2026-12-25T23:33:16+00:00",
  "model": "NLP_BERT_Model (Robert's fine-tuned BERT, labels negative/neutral/positive)",
  "model_loaded": true,
  "max_headline_age_hours": 72,
@@ -926,11 +926,19 @@
   },
   "AAPL": {
    "n": 10,
-   "avg_score": -0.027,
+   "avg_score": 0.014,
    "positive": 2,
    "neutral": 6,
    "negative": 2,
    "headlines": [
+    {
+     "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+     "published": "2026-12-25T21:48:35Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
+     "label": "positive",
+     "score": 0.973
+    },
     {
      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
      "published": "2026-12-25T21:02:45Z",
@@ -1002,14 +1010,6 @@
      "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
      "label": "neutral",
      "score": 0.0
-    },
-    {
-     "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-     "published": "2026-12-24T21:57:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
-     "label": "positive",
-     "score": 0.568
     }
    ]
   },
@@ -1104,9 +1104,9 @@
   },
   "NVDA": {
    "n": 10,
-   "avg_score": -0.039,
-   "positive": 1,
-   "neutral": 7,
+   "avg_score": -0.172,
+   "positive": 0,
+   "neutral": 8,
    "negative": 2,
    "headlines": [
     {
@@ -1116,6 +1116,30 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html",
      "label": "neutral",
      "score": -0.001
+    },
+    {
+     "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+     "published": "2026-12-25T22:50:01Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/",
+     "label": "neutral",
+     "score": 0.0
+    },
+    {
+     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+     "published": "2026-12-25T22:25:01Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/",
+     "label": "neutral",
+     "score": 0.005
+    },
+    {
+     "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+     "published": "2026-12-25T22:25:01Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
+     "label": "neutral",
+     "score": -0.0
     },
     {
      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
@@ -1164,40 +1188,24 @@
      "url": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/",
      "label": "neutral",
      "score": 0.012
-    },
-    {
-     "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
-     "published": "2026-12-25T20:05:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/25/3-reasons-to-buy-coca-cola-stock-before-2027/",
-     "label": "neutral",
-     "score": -0.001
-    },
-    {
-     "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-     "published": "2026-12-25T19:50:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/",
-     "label": "neutral",
-     "score": 0.376
-    },
-    {
-     "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
-     "published": "2026-12-25T19:26:02Z",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
-     "label": "positive",
-     "score": 0.963
     }
    ]
   },
   "AMZN": {
    "n": 10,
-   "avg_score": 0.106,
+   "avg_score": 0.032,
    "positive": 1,
-   "neutral": 9,
-   "negative": 0,
+   "neutral": 8,
+   "negative": 1,
    "headlines": [
+    {
+     "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+     "published": "2026-12-25T22:07:07Z",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html",
+     "label": "negative",
+     "score": -0.743
+    },
     {
      "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
      "published": "2026-12-25T20:11:01Z",
@@ -1269,14 +1277,6 @@
      "url": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
      "label": "neutral",
      "score": -0.003
-    },
-    {
-     "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
-     "published": "2026-12-25T12:07:52Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
-     "label": "neutral",
-     "score": 0.001
     }
    ]
   },
@@ -1371,11 +1371,19 @@
   },
   "META": {
    "n": 10,
-   "avg_score": 0.24,
+   "avg_score": 0.241,
    "positive": 3,
    "neutral": 6,
    "negative": 1,
    "headlines": [
+    {
+     "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+     "published": "2026-12-25T21:48:35Z",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
+     "label": "positive",
+     "score": 0.973
+    },
     {
      "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
      "published": "2026-12-25T17:47:51Z",
@@ -1447,14 +1455,6 @@
      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
      "label": "negative",
      "score": -0.936
-    },
-    {
-     "title": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
-     "published": "2026-12-25T11:11:28Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/robinhood-is-up-17-in-a-month-are-ai-trading-agents-really-that-good?ref=yahoofinance&tlnk=yf-261225-hqc24w4c",
-     "label": "positive",
-     "score": 0.965
     }
    ]
   },
@@ -1549,11 +1549,27 @@
   },
   "AVGO": {
    "n": 10,
-   "avg_score": 0.08,
+   "avg_score": 0.15,
    "positive": 2,
-   "neutral": 6,
-   "negative": 2,
+   "neutral": 7,
+   "negative": 1,
    "headlines": [
+    {
+     "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+     "published": "2026-12-25T23:09:04Z",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html",
+     "label": "neutral",
+     "score": 0.011
+    },
+    {
+     "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+     "published": "2026-12-25T22:07:49Z",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html",
+     "label": "neutral",
+     "score": -0.002
+    },
     {
      "title": "The 3 Best Stocks to Buy Before the New Year",
      "published": "2026-12-25T18:49:01Z",
@@ -1617,22 +1633,6 @@
      "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/",
      "label": "negative",
      "score": -0.481
-    },
-    {
-     "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-     "published": "2026-12-25T12:18:28Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-     "label": "negative",
-     "score": -0.698
-    },
-    {
-     "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
-     "published": "2026-12-25T12:07:05Z",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
-     "label": "neutral",
-     "score": 0.013
     }
    ]
   },
@@ -1904,11 +1904,11 @@
    ]
   },
   "UNH": {
-   "n": 7,
-   "avg_score": -0.37,
+   "n": 6,
+   "avg_score": -0.284,
    "positive": 0,
    "neutral": 4,
-   "negative": 3,
+   "negative": 2,
    "headlines": [
     {
      "title": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
@@ -1957,24 +1957,24 @@
      "url": "https://www.tikr.com/blog/25-upside-for-unitedhealth-raymond-james-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261223-qgf6367j",
      "label": "neutral",
      "score": -0.004
-    },
-    {
-     "title": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
-     "published": "2026-12-22T21:50:04Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html",
-     "label": "negative",
-     "score": -0.886
     }
    ]
   },
   "LLY": {
    "n": 10,
-   "avg_score": 0.177,
-   "positive": 3,
-   "neutral": 6,
+   "avg_score": 0.084,
+   "positive": 2,
+   "neutral": 7,
    "negative": 1,
    "headlines": [
+    {
+     "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+     "published": "2026-12-25T23:05:01Z",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
+     "label": "neutral",
+     "score": 0.026
+    },
     {
      "title": "What Eli Lilly (LLY) Bulls Got Right",
      "published": "2026-12-25T21:07:46Z",
@@ -2046,14 +2046,6 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-santa-rally-4-large-130600381.html",
      "label": "neutral",
      "score": 0.001
-    },
-    {
-     "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
-     "published": "2026-12-24T13:05:00Z",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/healthcare/articles/5-big-pharma-stocks-poised-130500969.html",
-     "label": "positive",
-     "score": 0.955
     }
    ]
   },
