@@ -2,14 +2,10 @@ name: Quotes, signals and sentiment
 
 on:
   schedule:
-    # Before each trading check-in (8:20am, 12:20pm, 3:20pm ET). GitHub can start these 5 to 20 minutes late.
-    # Two tries before each run, because GitHub sometimes skips or delays scheduled runs.
-    - cron: "40 12 * * 1-5"   # 7:40am ET (winter)
-    - cron: "2 13 * * 1-5"    # 8:02am ET
-    - cron: "40 16 * * 1-5"   # 11:40am ET
-    - cron: "2 17 * * 1-5"    # 12:02pm ET
-    - cron: "40 19 * * 1-5"   # 2:40pm ET
-    - cron: "2 20 * * 1-5"    # 3:02pm ET
+    # GitHub starts scheduled runs late, by 4 to 6 hours over the holidays (seen Dec 24 to 25, 2026).
+    # Firing every 15 minutes on weekdays means a run lands roughly every 15 minutes all day anyway,
+    # so each check-in finds data that is minutes old, whatever the delay. Public repo, so no minutes cost.
+    - cron: "*/15 * * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,6 +14,8 @@ on:
       - "scripts/signals.py"
       - "scripts/sentiment.py"
       - "scripts/candles.py"
+      - "scripts/quant_math.py"
+      - "scripts/quantlib.py"
       - ".github/workflows/signals.yml"
 
 permissions:
@@ -43,6 +41,8 @@ jobs:
           APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
           APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
         run: python scripts/candles.py
+      - name: Quant math (log returns, SD, Sharpe, beta, CAPM, VaR, N(d2))
+        run: python scripts/quant_math.py
       - name: Check out Robert's BERT model (public repo)
         uses: actions/checkout@v4
         with:
@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add data/quotes data/signals data/sentiment data/candles
+          git add data/quotes data/signals data/sentiment data/candles data/quant
           if git diff --cached --quiet; then echo "No changes"; else
             git commit -m "Quotes, signals and sentiment $(date -u +%FT%H:%MZ)"
             git pull --rebase origin main

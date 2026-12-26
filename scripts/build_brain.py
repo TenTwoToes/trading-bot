@@ -300,8 +300,8 @@ note("Tickers", "Benchmark", ["ticker"], "SPY from its Dec 23, 2026 close of $73
 
 # ---------------------------------------------------------------- Layers (orange) = the cake layers
 LAYERS = {
-    "Quant layer": ("Backtested rules computed by the GitHub Action (data/signals/latest.json).",
-                    ["Rule - The cake", "Rule - Trend filter", "Rule - Dual momentum", "Rule - Vol target the leveraged sleeve", "Strategy lab"]),
+    "Quant layer": ("Backtested rules computed by the GitHub Action (data/signals/latest.json), plus the ten fundamental equations in [[Quant math]] (data/quant/latest.json) and the candle reads from Alpaca (data/candles/latest.json).",
+                    ["Quant math", "Rule - The cake", "Rule - Trend filter", "Rule - Dual momentum", "Rule - Vol target the leveraged sleeve", "Strategy lab"]),
     "Second brain layer": ("This vault. Published research, tested on our own data, boiled down into [[Playbook]].",
                            ["Playbook", "Home", "Rule - Only trade what survives 2010 on"]),
     "Sentiment layer": ("Robert's NLP_BERT_Model scoring Yahoo Finance headlines (data/sentiment/latest.json). Reads single-company headlines well and mixed ones poorly.",
@@ -324,6 +324,47 @@ note("Challenges", "Challenge 2", ["challenge"],
      "Sessions: Dec 24 (half day), Dec 28, 29, 30, 31, Jan 4, 5, 6. Calendar: the whole run sits in the [[Santa Claus rally]] window, Dec 24 and Dec 31 are pre-holiday sessions, Dec 31 to Jan 6 is a [[Turn of the month]] window.",
      ["Challenge 1", "Rule - Account floor", "Backtest - Can the bot make 500", "Playbook", "Benchmark"])
 
+# ---------------------------------------------------------------- Equations (teal): the quant layer's math, added Dec 26, 2026
+EQS = [
+    ("Eq 01 - Time value of money", "FV = PV x (1 + r)^n", "Future value of money growing at rate r for n periods. The bot runs it backward to get the growth needed per close to reach the $1,500 goal (portfolio_risk.py tvm).",
+     ["Challenge 2", "Backtest - Can the bot make 500"]),
+    ("Eq 02 - Log return", "r_t = ln(P_t / P_t-1)", "Returns that add up over time, so a week is the sum of its days. Every other equation here is built on daily log returns (quant_math.py logret_1d, logret_5d).",
+     ["Eq 08 - Standard deviation", "Eq 07 - Geometric Brownian motion"]),
+    ("Eq 03 - Sharpe ratio", "SR = (Rp - Rf) / SD(Rp)", "Return earned per unit of risk. Used to compare tickers and to judge whether a strategy's gains are worth its swings (quant_math.py sharpe_1y).",
+     ["Sharpe ratio", "Eq 08 - Standard deviation", "Strategy lab"]),
+    ("Eq 04 - CAPM", "E(R) = Rf + Beta x (Rm - Rf)", "Expected return from market risk alone. Rf is the 13-week T-bill yield and Rm - Rf is SPY's yearly return over SHY since 2005. Used as the drift in the odds models (capm_er_ann).",
+     ["Eq 09 - Beta", "Eq 07 - Geometric Brownian motion"]),
+    ("Eq 05 - Black-Scholes N(d2)", "d2 = [ln(S/K) + (mu - vol^2/2) T] / (vol sqrt T), chance = N(d2)", "No options are traded here, but the N(d2) piece of Black-Scholes gives the chance a price ends above a level. The bot uses it for the chance of finishing above a target or below a stop by Jan 6 (p_end_above_target, p_up_horizon).",
+     ["Eq 07 - Geometric Brownian motion", "Rule - Check the odds before entry"]),
+    ("Eq 06 - Binomial model", "u = e^(vol sqrt dt), d = 1/u", "Builds a tree of up and down steps. With the stop and target as walls, it gives the chance the target is touched before the stop (p_target_first, p_stop_first).",
+     ["Rule - Check the odds before entry", "Position sizing"]),
+    ("Eq 07 - Geometric Brownian motion", "dS/S = mu dt + vol dW", "Prices as a random walk in percent terms. The bot runs 20,000 correlated paths of the whole portfolio to Jan 6 to get the chance of reaching $1,500 and of touching the $920 floor (gbm).",
+     ["Rule - Account floor", "Backtest - Can the bot make 500", "Eq 04 - CAPM"]),
+    ("Eq 08 - Standard deviation", "SD = sqrt(E[(R - mean)^2])", "The basic measure of how much a price swings. 20-day SD drives the vol target cap and every risk number (sd_ann_20).",
+     ["Volatility targeting", "Rule - Vol target the leveraged sleeve", "Eq 10 - Value at Risk"]),
+    ("Eq 09 - Beta", "Beta = Cov(Ri, Rm) / Var(Rm)", "How much a ticker moves with the market. SSO is about 2, QQQ about 1.45, XLE was slightly negative in 2026, which makes it a diversifier (beta_1y).",
+     ["Eq 04 - CAPM", "SSO", "QQQ"]),
+    ("Eq 10 - Value at Risk", "VaR95 = 1.645 x SD x sqrt(days) - drift", "The loss the portfolio should not exceed on 95% of days. The bot checks it to Jan 6 against the distance to the $920 floor before every trade (var95_horizon, floor_guard_ok).",
+     ["Rule - VaR floor guard", "Rule - Account floor", "Max drawdown"]),
+]
+for k, formula, body, links in EQS:
+    note("Equations", k, ["equation"], f"`{formula}`\n\n{body}", links + ["Quant math"])
+note("Equations", "Quant math", ["hub", "equation"],
+     "The ten fundamental equations in the quant layer of the cake. Code: scripts/quantlib.py. Per-ticker numbers refresh in data/quant/latest.json, and each check-in runs scripts/portfolio_risk.py on its planned portfolio.\n\n"
+     + "\n".join(f"- [[{k}]]: `{f}`" for k, f, _, _ in EQS),
+     ["Quant layer", "Playbook", "Rule - VaR floor guard", "Rule - Check the odds before entry"])
+RULES2 = {
+    "Rule - VaR floor guard": ("HARD", "Before any buy, run portfolio_risk.py on the planned portfolio. The 95% VaR to Jan 6 must stay at or under the distance from equity to $920 (floor_guard_ok true). If not, shrink or drop the riskiest buy first, starting with leveraged ETFs.",
+                               ["Eq 10 - Value at Risk", "Rule - Account floor", "Risk layer", "Quant math"]),
+    "Rule - Check the odds before entry": ("LIVE", "For each new position, set the stop and target first, then read p_target_first, p_stop_first and reward_to_risk. Prefer setups where the target is at least as likely as the stop or the reward is bigger than the risk. Odds are model estimates from past volatility, not promises.",
+                                           ["Eq 06 - Binomial model", "Eq 05 - Black-Scholes N(d2)", "Position sizing", "Quant math"]),
+}
+for k, (status, body, links) in RULES2.items():
+    note("Rules", k, ["rule", status.lower()], f"**Status: {status}**\n\n{body}", links + ["Playbook"], {"status": status})
+note("Sessions", "Trade Journal", ["hub", "journal"],
+     "Daily two-paragraph notes on the trades, why they were made, and how they went. Written after each session by the daily review and synced here from the dashboard. Each check-in reads the latest lessons before it trades.",
+     ["Home", "Challenge 2", "Q&A Log"]) if False else None
+
 # ---------------------------------------------------------------- Hubs (white)
 note("", "Playbook", ["hub"],
      f"""The rules the bot reads first each run. Built from the papers in this vault and re-tested on Robert's price data (scripts/research_tests.py).
@@ -344,8 +385,16 @@ note("", "Playbook", ["hub"],
 - [[Rule - Small cap January tilt]]
 - [[Rule - Sector reversal]]
 
+## Quant math (before every trade)
+- [[Rule - VaR floor guard]]: 95% VaR to Jan 6 must fit inside the distance to $920 (hard).
+- [[Rule - Check the odds before entry]]: stop and target first, then read the binomial and N(d2) odds.
+- All ten equations: [[Quant math]].
+
+## Learn from the journal
+- Read the last few session notes in [[Trade Journal]] before trading and avoid repeating a mistake they name.
+
 ## Always on
-- [[Rule - Risk limits]] and [[Rule - Account floor]] beat every other rule.
+- [[Rule - Risk limits]], [[Rule - Account floor]] and [[Rule - VaR floor guard]] beat every other rule.
 - Core quant rules: [[Rule - The cake]], [[Rule - Trend filter]], [[Rule - Sector momentum]], [[Rule - Dual momentum]], [[Rule - RSI-2 dip buy]].
 
 ## How to cite
@@ -357,8 +406,8 @@ note("", "Home", ["hub"],
      "Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].\n\n"
      "- Layers: [[Quant layer]], [[Second brain layer]], [[Sentiment layer]], [[Research layer]], [[Risk layer]]\n"
      "- Concepts: [[Calendar effects]], [[Volatility targeting]], [[Overnight drift]], [[Time-series momentum]], [[Publication decay]]\n"
-     "- Evidence: [[Strategy lab]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
-     "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers, blue challenges, pink Q&A.",
+     "- Evidence: [[Strategy lab]]\n- Quant math: [[Quant math]]\n- Daily trade notes: [[Trade Journal]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
+     "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers, blue challenges, pink Q&A, teal equations, gray session notes.",
      [])
 
 # ---------------------------------------------------------------- Obsidian config
@@ -373,6 +422,8 @@ GRAPH = {
         {"query": "path:Tickers", "color": {"a": 1, "rgb": 2346738}},      # cyan
         {"query": "path:Layers", "color": {"a": 1, "rgb": 16031806}},      # orange
         {"query": "path:Challenges", "color": {"a": 1, "rgb": 6583551}},   # blue
+        {"query": "path:Equations", "color": {"a": 1, "rgb": 1752220}},    # teal
+        {"query": "path:Sessions", "color": {"a": 1, "rgb": 11184810}},    # gray
     ],
     "collapse-display": False, "showArrow": False, "textFadeMultiplier": 0, "nodeSizeMultiplier": 1.2, "lineSizeMultiplier": 1,
     "collapse-forces": False, "centerStrength": 0.5, "repelStrength": 10, "linkStrength": 1, "linkDistance": 250, "scale": 1, "close": False,
@@ -430,7 +481,7 @@ def main():
     (OUT / ".obsidian" / "graph.json").write_text(json.dumps(GRAPH, indent=2))
     (OUT / ".obsidian" / "app.json").write_text(json.dumps({"alwaysUpdateLinks": True}, indent=2))
     # sanity: every link resolves
-    names = {pathlib.Path(k).stem for k in notes} | {p.stem for p in (OUT / "Q&A").glob("*.md")}
+    names = {pathlib.Path(k).stem for k in notes} | {p.stem for p in (OUT / "Q&A").glob("*.md")} | {p.stem for p in (OUT / "Sessions").glob("*.md")}
     import re
     missing = sorted({m for t in notes.values() for m in re.findall(r"\[\[([^\]]+)\]\]", t) if m not in names})
     print(len(notes), "notes,", sum(t.count("[[") for t in notes.values()), "links, unresolved:", missing)

@@ -57,6 +57,20 @@
       }
     },
     {
+      "query": "path:Equations",
+      "color": {
+        "a": 1,
+        "rgb": 1752220
+      }
+    },
+    {
+      "query": "path:Sessions",
+      "color": {
+        "a": 1,
+        "rgb": 11184810
+      }
+    },
+    {
       "query": "path:Q&A",
       "color": {
         "a": 1,

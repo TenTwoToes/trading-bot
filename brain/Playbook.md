@@ -21,8 +21,16 @@ The rules the bot reads first each run. Built from the papers in this vault and 
 - [[Rule - Small cap January tilt]]
 - [[Rule - Sector reversal]]
 
+## Quant math (before every trade)
+- [[Rule - VaR floor guard]]: 95% VaR to Jan 6 must fit inside the distance to $920 (hard).
+- [[Rule - Check the odds before entry]]: stop and target first, then read the binomial and N(d2) odds.
+- All ten equations: [[Quant math]].
+
+## Learn from the journal
+- Read the last few session notes in [[Trade Journal]] before trading and avoid repeating a mistake they name.
+
 ## Always on
-- [[Rule - Risk limits]] and [[Rule - Account floor]] beat every other rule.
+- [[Rule - Risk limits]], [[Rule - Account floor]] and [[Rule - VaR floor guard]] beat every other rule.
 - Core quant rules: [[Rule - The cake]], [[Rule - Trend filter]], [[Rule - Sector momentum]], [[Rule - Dual momentum]], [[Rule - RSI-2 dip buy]].
 
 ## How to cite
