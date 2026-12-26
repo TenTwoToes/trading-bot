@@ -344,13 +344,15 @@ EQS = [
      ["Volatility targeting", "Rule - Vol target the leveraged sleeve", "Eq 10 - Value at Risk"]),
     ("Eq 09 - Beta", "Beta = Cov(Ri, Rm) / Var(Rm)", "How much a ticker moves with the market. SSO is about 2, QQQ about 1.45, XLE was slightly negative in 2026, which makes it a diversifier (beta_1y).",
      ["Eq 04 - CAPM", "SSO", "QQQ"]),
+    ("Eq 11 - Expected value (edge)", "Edge (EV) = (P_win x Average win) - (P_loss x Average loss)", "The average profit per trade. Positive means a mathematical advantage, zero or negative means no edge. It only proves anything over a large sample, so scripts/edge.py also gives a bootstrap 90% interval: if that spans zero, the result could be luck. Run at the end of every challenge and logged in Backtests as Edge notes, so each new test can be compared.",
+     ["Trade Journal", "Challenge 2", "Out-of-sample testing"]),
     ("Eq 10 - Value at Risk", "VaR95 = 1.645 x SD x sqrt(days) - drift", "The loss the portfolio should not exceed on 95% of days. The bot checks it to Jan 6 against the distance to the $920 floor before every trade (var95_horizon, floor_guard_ok).",
      ["Rule - VaR floor guard", "Rule - Account floor", "Max drawdown"]),
 ]
 for k, formula, body, links in EQS:
     note("Equations", k, ["equation"], f"`{formula}`\n\n{body}", links + ["Quant math"])
 note("Equations", "Quant math", ["hub", "equation"],
-     "The ten fundamental equations in the quant layer of the cake. Code: scripts/quantlib.py. Per-ticker numbers refresh in data/quant/latest.json, and each check-in runs scripts/portfolio_risk.py on its planned portfolio.\n\n"
+     "The fundamental equations in the quant layer. Code: scripts/quantlib.py. Per-ticker numbers refresh in data/quant/latest.json, and each check-in runs scripts/portfolio_risk.py on its planned portfolio.\n\n"
      + "\n".join(f"- [[{k}]]: `{f}`" for k, f, _, _ in EQS),
      ["Quant layer", "Playbook", "Rule - VaR floor guard", "Rule - Check the odds before entry"])
 RULES2 = {
