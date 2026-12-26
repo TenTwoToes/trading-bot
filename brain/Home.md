@@ -10,6 +10,7 @@ Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].
 - Evidence: [[Strategy lab]]
 - Quant math: [[Quant math]]
 - Daily trade notes: [[Trade Journal]]
+- Future ideas, not started: [[Roadmap]]
 - Challenges: [[Challenge 1]], [[Challenge 2]]
 - Conversations with Robert: [[Q&A Log]]
 

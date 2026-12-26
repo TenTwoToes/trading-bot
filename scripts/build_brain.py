@@ -389,6 +389,19 @@ note("Rules", "Rule - Research and sentiment must agree", ["rule", "live"],
      "**Status: LIVE**\n\nFor any ticker you trade, read the news first, then score those headlines with BERT. Agree (both positive or both negative) adds conviction. Disagree means Claude's reading of the story wins and the position is sized down or skipped. BERT counts most on company results and price-move headlines and least on events, macro and commodity news (see [[Backtest - BERT spot check]]). A clearly bad event (downgrade, guidance cut, lawsuit, bankruptcy risk) tightens the stop whatever BERT says.",
      ["Research and sentiment layer", "Backtest - BERT spot check", "Playbook"], {"status": "LIVE"})
 
+# ---------------------------------------------------------------- Roadmap: ideas recorded for later, not being worked on yet (Dec 26, 2026)
+note("Concepts", "Forward testing", ["concept", "roadmap"],
+     "**Status: not started. Recorded for later, Robert said we are not going into this right now.**\n\n"
+     "Running a strategy live on new data, in real time, with its rules frozen, after the backtest is done. It is the next step past a backtest because nothing in the future can leak in and the rules cannot be tweaked to fit what already happened. Paper trading is a form of it, but only if the rules stay fixed for the whole run and the sample is big enough (many weeks and many trades) to tell skill from luck. The challenges so far changed the rules between runs, so they are closer to development than a true forward test.",
+     ["Out-of-sample testing", "Eq 11 - Expected value (edge)", "Strategy lab", "Roadmap"])
+note("Concepts", "Stress testing", ["concept", "roadmap"],
+     "**Status: not started. Recorded for later, Robert said we are not going into this right now.**\n\n"
+     "Checking how the strategy and the account would hold up in bad conditions: replaying crashes like 2008, the Feb to Mar 2020 drop and the 2022 rate shock, shocking prices by set amounts (for example the market down 10% in a day, VIX doubling, rates up 1%), and running Monte Carlo paths with fatter tails than normal. The goal is to see the worst likely loss and whether the $920 style floor and the VaR guard would actually protect the account.",
+     ["Eq 10 - Value at Risk", "Eq 07 - Geometric Brownian motion", "Max drawdown", "Rule - Account floor", "Roadmap"])
+note("", "Roadmap", ["hub", "roadmap"],
+     "Ideas recorded for future tests. Nothing here is being worked on yet.\n\n- [[Forward testing]]: not started\n- [[Stress testing]]: not started",
+     ["Home", "Challenge 2"])
+
 # ---------------------------------------------------------------- Hubs (white)
 note("", "Playbook", ["hub"],
      f"""The rules the bot reads first each run. Built from the papers in this vault and re-tested on Robert's price data (scripts/research_tests.py).
@@ -433,7 +446,7 @@ note("", "Home", ["hub"],
      "Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].\n\n"
      "- Layers: [[Quant layer]], [[Second brain layer]], [[Research and sentiment layer]], [[Risk layer]]\n"
      "- Concepts: [[Calendar effects]], [[Volatility targeting]], [[Overnight drift]], [[Time-series momentum]], [[Publication decay]]\n"
-     "- Evidence: [[Strategy lab]]\n- Quant math: [[Quant math]]\n- Daily trade notes: [[Trade Journal]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
+     "- Evidence: [[Strategy lab]]\n- Quant math: [[Quant math]]\n- Daily trade notes: [[Trade Journal]]\n- Future ideas, not started: [[Roadmap]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
      "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers, blue challenges, pink Q&A, teal equations, gray session notes.",
      [])
 
