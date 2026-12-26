@@ -33,8 +33,8 @@
    "id": "L1",
    "type": "file",
    "file": "Layers/Second brain layer.md",
-   "x": 725,
-   "y": -276,
+   "x": 770,
+   "y": -60,
    "width": 260,
    "height": 120,
    "color": "2"
@@ -42,9 +42,9 @@
   {
    "id": "L2",
    "type": "file",
-   "file": "Layers/Sentiment layer.md",
-   "x": 399,
-   "y": 506,
+   "file": "Layers/Research and sentiment layer.md",
+   "x": -129,
+   "y": 640,
    "width": 260,
    "height": 120,
    "color": "2"
@@ -52,19 +52,9 @@
   {
    "id": "L3",
    "type": "file",
-   "file": "Layers/Research layer.md",
-   "x": -659,
-   "y": 506,
-   "width": 260,
-   "height": 120,
-   "color": "2"
-  },
-  {
-   "id": "L4",
-   "type": "file",
    "file": "Layers/Risk layer.md",
-   "x": -985,
-   "y": -276,
+   "x": -1030,
+   "y": -59,
    "width": 260,
    "height": 120,
    "color": "2"
@@ -235,6 +225,16 @@
    "file": "Backtests/Backtest - Core strategies.md",
    "x": 1200,
    "y": 880,
+   "width": 260,
+   "height": 120,
+   "color": "3"
+  },
+  {
+   "id": "B9",
+   "type": "file",
+   "file": "Backtests/Backtest - BERT spot check.md",
+   "x": 1200,
+   "y": 1040,
    "width": 260,
    "height": 120,
    "color": "3"
@@ -430,11 +430,6 @@
    "id": "eh3",
    "fromNode": "home",
    "toNode": "L3"
-  },
-  {
-   "id": "eh4",
-   "fromNode": "home",
-   "toNode": "L4"
   },
   {
    "id": "er0",

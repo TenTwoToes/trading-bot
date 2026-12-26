@@ -26,6 +26,9 @@ The rules the bot reads first each run. Built from the papers in this vault and 
 - [[Rule - Check the odds before entry]]: stop and target first, then read the binomial and N(d2) odds.
 - All ten equations: [[Quant math]].
 
+## Research and sentiment together
+- [[Rule - Research and sentiment must agree]]: find the news, score those exact headlines with BERT, act only when the two line up.
+
 ## Learn from the journal
 - Read the last few session notes in [[Trade Journal]] before trading and avoid repeating a mistake they name.
 

@@ -304,9 +304,9 @@ LAYERS = {
                     ["Quant math", "Rule - The cake", "Rule - Trend filter", "Rule - Dual momentum", "Rule - Vol target the leveraged sleeve", "Strategy lab"]),
     "Second brain layer": ("This vault. Published research, tested on our own data, boiled down into [[Playbook]].",
                            ["Playbook", "Home", "Rule - Only trade what survives 2010 on"]),
-    "Sentiment layer": ("Robert's NLP_BERT_Model scoring Yahoo Finance headlines (data/sentiment/latest.json). Reads single-company headlines well and mixed ones poorly.",
-                        ["Home", "Research layer"]),
-    "Research layer": ("trader-news method: overnight news, earnings, macro events, Reddit trackers.", ["Sentiment layer", "Home"]),
+    "Research and sentiment layer": ("One layer since Dec 26, 2026, because what the news says and how it feels go together. Each check-in finds the news (trader-news method: overnight news, earnings, macro events, Reddit trackers), scores those exact headlines with Robert's NLP_BERT_Model, and checks BERT against its own reading of the story. The GitHub Action also scores Yahoo Finance headlines every 15 minutes (data/sentiment/latest.json). "
+                                     "BERT is trusted most on company results and price-move headlines and least on events and macro news, where Claude's reading wins (see [[Backtest - BERT spot check]]).",
+                                     ["Home", "Backtest - BERT spot check", "Rule - Research and sentiment must agree"]),
     "Risk layer": ("trader-risk check.py, the risk limits and the $920 floor. Always wins.", ["Rule - Risk limits", "Rule - Account floor", "Position sizing"]),
 }
 for k, (body, links) in LAYERS.items():
@@ -365,6 +365,28 @@ note("Sessions", "Trade Journal", ["hub", "journal"],
      "Daily two-paragraph notes on the trades, why they were made, and how they went. Written after each session by the daily review and synced here from the dashboard. Each check-in reads the latest lessons before it trades.",
      ["Home", "Challenge 2", "Q&A Log"]) if False else None
 
+note("Backtests", "Backtest - BERT spot check", ["backtest"],
+     """Ten clear headlines run through NLP_BERT_Model on Dec 26, 2026, plus three news-style ones.
+
+| Headline type | Example | BERT |
+|---|---|---|
+| Results with numbers | "Operating profit rose to EUR 13.1 mn from EUR 8.7 mn" | positive 0.98 (right) |
+| Price move | "Shares soar 20% after earnings beat expectations" | positive 0.98 (right) |
+| Price move | "The shares fell sharply after the profit warning" | negative 0.97 (right) |
+| Results with numbers | "Net sales decreased to EUR 220.5 mn from EUR 470.0 mn" | negative 0.98 (right) |
+| Event | "Firm files for bankruptcy as debt mounts" | neutral 0.99 (wrong) |
+| Event | "Company announces layoffs of 10,000 workers" | neutral 0.98 (debatable) |
+| Event | "Company reports record profits and raises full-year guidance" | neutral 0.98 (wrong) |
+| Macro | "Fed signals more rate hikes as inflation stays hot" | positive 0.80 (wrong for stocks) |
+| Commodity | "Oil falls 4% as Iran tensions ease" | negative 0.91 (bad for XLE, not for the market) |
+| Mixed | "Nvidia shares jump after record data center revenue" | negative 0.75 (wrong) |
+
+**Verdict:** BERT learned from short results-style sentences, so it reads numbers and price moves well and events, macro and longer news headlines poorly. Use it as a second opinion that has to agree with the research, never as the deciding vote.""",
+     ["Research and sentiment layer", "Rule - Research and sentiment must agree"])
+note("Rules", "Rule - Research and sentiment must agree", ["rule", "live"],
+     "**Status: LIVE**\n\nFor any ticker you trade, read the news first, then score those headlines with BERT. Agree (both positive or both negative) adds conviction. Disagree means Claude's reading of the story wins and the position is sized down or skipped. BERT counts most on company results and price-move headlines and least on events, macro and commodity news (see [[Backtest - BERT spot check]]). A clearly bad event (downgrade, guidance cut, lawsuit, bankruptcy risk) tightens the stop whatever BERT says.",
+     ["Research and sentiment layer", "Backtest - BERT spot check", "Playbook"], {"status": "LIVE"})
+
 # ---------------------------------------------------------------- Hubs (white)
 note("", "Playbook", ["hub"],
      f"""The rules the bot reads first each run. Built from the papers in this vault and re-tested on Robert's price data (scripts/research_tests.py).
@@ -390,6 +412,9 @@ note("", "Playbook", ["hub"],
 - [[Rule - Check the odds before entry]]: stop and target first, then read the binomial and N(d2) odds.
 - All ten equations: [[Quant math]].
 
+## Research and sentiment together
+- [[Rule - Research and sentiment must agree]]: find the news, score those exact headlines with BERT, act only when the two line up.
+
 ## Learn from the journal
 - Read the last few session notes in [[Trade Journal]] before trading and avoid repeating a mistake they name.
 
@@ -404,7 +429,7 @@ Today's calendar flags are in data/signals/latest.json under playbook.calendar."
 
 note("", "Home", ["hub"],
      "Mind Beta 1, the trading bot's second brain. Start at [[Playbook]].\n\n"
-     "- Layers: [[Quant layer]], [[Second brain layer]], [[Sentiment layer]], [[Research layer]], [[Risk layer]]\n"
+     "- Layers: [[Quant layer]], [[Second brain layer]], [[Research and sentiment layer]], [[Risk layer]]\n"
      "- Concepts: [[Calendar effects]], [[Volatility targeting]], [[Overnight drift]], [[Time-series momentum]], [[Publication decay]]\n"
      "- Evidence: [[Strategy lab]]\n- Quant math: [[Quant math]]\n- Daily trade notes: [[Trade Journal]]\n- Challenges: [[Challenge 1]], [[Challenge 2]]\n- Conversations with Robert: [[Q&A Log]]\n\n"
      "Colors in graph view: red papers, purple concepts, green rules, yellow backtests, cyan tickers, orange layers, blue challenges, pink Q&A, teal equations, gray session notes.",
