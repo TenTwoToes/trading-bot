@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:41:09+00:00",
+ "generated_at": "2026-12-26T07:53:23+00:00",
  "model": "NLP_BERT_Model (Robert's fine-tuned BERT, labels negative/neutral/positive)",
  "model_loaded": true,
  "max_headline_age_hours": 72,
