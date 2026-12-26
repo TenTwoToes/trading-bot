@@ -318,7 +318,7 @@ note("Layers", "Strategy lab", ["layer"], "The backtests on the dashboard and in
 # ---------------------------------------------------------------- Challenges
 note("Challenges", "Challenge 1", ["challenge"],
      "$500 fake, Nov 25 to Dec 4, 2026. Ended at $497.60 (-0.48%) vs SPY +1.30%. Sat in 53 to 65% cash and defensive sectors during a rebound, used stale quotes, and BERT never loaded.",
-     ["Challenge 2", "Sentiment layer"])
+     ["Challenge 2", "Research and sentiment layer"])
 note("Challenges", "Challenge 2", ["challenge"],
      "$1,000 fake, 8 sessions, Dec 24, 2026 to Jan 6, 2027. Stretch goal $500 (end at $1,500). Hard floor $920. Benchmark SPY from the Dec 23 close.\n\n"
      "Sessions: Dec 24 (half day), Dec 28, 29, 30, 31, Jan 4, 5, 6. Calendar: the whole run sits in the [[Santa Claus rally]] window, Dec 24 and Dec 31 are pre-holiday sessions, Dec 31 to Jan 6 is a [[Turn of the month]] window.",

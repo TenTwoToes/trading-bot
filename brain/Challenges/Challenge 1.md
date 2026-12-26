@@ -7,4 +7,4 @@ $500 fake, Nov 25 to Dec 4, 2026. Ended at $497.60 (-0.48%) vs SPY +1.30%. Sat i
 
 ## Connected
 - [[Challenge 2]]
-- [[Sentiment layer]]
+- [[Research and sentiment layer]]
