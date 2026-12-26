@@ -16,6 +16,7 @@ on:
       - "scripts/candles.py"
       - "scripts/quant_math.py"
       - "scripts/quantlib.py"
+      - "scripts/macro.py"
       - ".github/workflows/signals.yml"
 
 permissions:
@@ -48,14 +49,19 @@ jobs:
         with:
           repository: TenTwoToes/nlp-bert-model
           path: bert-model
-      - name: Score headlines
+      - name: Macro gauges and economic calendar
+        run: python scripts/macro.py || echo "macro step failed"
+      - name: Score headlines (Alpaca news + Yahoo) with BERT, analyst moves
+        env:
+          APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
         run: |
           if [ -f bert-model/model/config.json ]; then python scripts/sentiment.py bert-model/model; else python scripts/sentiment.py; fi
       - name: Commit
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add data/quotes data/signals data/sentiment data/candles data/quant
+          git add data/quotes data/signals data/sentiment data/candles data/quant data/macro
           if git diff --cached --quiet; then echo "No changes"; else
             git commit -m "Quotes, signals and sentiment $(date -u +%FT%H:%MZ)"
             git pull --rebase origin main
