@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:13:05+00:00",
+ "generated_at": "2026-12-28T03:30:59+00:00",
  "regime": "risk-on",
  "regime_why": "VIX 14.8, VIX/VIX3M 0.79, calm and in contango",
  "vix_term_ratio": 0.792,
@@ -50,36 +50,36 @@
    "pctile_1y": 99.6
   },
   "DXY_dollar": {
-   "last": 106.06,
-   "date": "2026-12-24",
-   "chg_1d": -0.31,
-   "chg_1d_pct": -0.29,
-   "chg_5d_pct": 0.01,
-   "pctile_1y": 98.0
+   "last": 106.253,
+   "date": "2026-12-27",
+   "chg_1d": 0.193,
+   "chg_1d_pct": 0.18,
+   "chg_5d_pct": -0.03,
+   "pctile_1y": 98.8
   },
   "CL_crude": {
-   "last": 80.93,
-   "date": "2026-12-24",
-   "chg_1d": -0.36,
-   "chg_1d_pct": -0.44,
-   "chg_5d_pct": -0.71,
-   "pctile_1y": 31.9
+   "last": 80.66,
+   "date": "2026-12-27",
+   "chg_1d": -0.27,
+   "chg_1d_pct": -0.33,
+   "chg_5d_pct": -0.73,
+   "pctile_1y": 31.1
   },
   "GC_gold": {
-   "last": 3646.7,
-   "date": "2026-12-24",
-   "chg_1d": 28.1,
-   "chg_1d_pct": 0.78,
-   "chg_5d_pct": -2.35,
-   "pctile_1y": 4.0
+   "last": 3603.3,
+   "date": "2026-12-27",
+   "chg_1d": -43.4,
+   "chg_1d_pct": -1.19,
+   "chg_5d_pct": -2.03,
+   "pctile_1y": 1.6
   },
   "BTC": {
-   "last": 49215.5,
-   "date": "2026-12-26",
-   "chg_1d": -640.629,
-   "chg_1d_pct": -1.28,
-   "chg_5d_pct": 9.41,
-   "pctile_1y": 5.7
+   "last": 48491.941,
+   "date": "2026-12-28",
+   "chg_1d": -805.703,
+   "chg_1d_pct": -1.63,
+   "chg_5d_pct": 1.06,
+   "pctile_1y": 5.5
   },
   "HYG_high_yield": {
    "last": 76.37,
@@ -90,7 +90,17 @@
    "pctile_1y": 42.2
   }
  },
- "calendar_us": [],
+ "calendar_us": [
+  {
+   "when_et": "Wed Dec 30 02:00 PM ET",
+   "date": "2026-12-30",
+   "event": "FOMC Meeting Minutes",
+   "impact": "High",
+   "forecast": null,
+   "previous": null,
+   "actual": null
+  }
+ ],
  "calendar_errors": [
   "ff_calendar_nextweek.json: HTTP Error 404: Not Found"
  ]
