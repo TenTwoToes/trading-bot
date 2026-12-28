@@ -1,70 +1,70 @@
 {
- "generated_at": "2026-12-28T03:30:24+00:00",
+ "generated_at": "2026-12-28T12:08:42+00:00",
  "note": "Delayed quotes from Yahoo via yfinance, including pre/post-market. 'prev_close' is the last regular-session close.",
  "quotes": {
   "SPY": {
-   "price": 739.841,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 735.55,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 740.23,
-   "change_pct": -0.05,
-   "session_high": 740.47,
-   "session_low": 735.77
+   "change_pct": -0.63,
+   "session_high": 736.7,
+   "session_low": 735.52
   },
   "QQQ": {
-   "price": 679.749,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 673.16,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 680.84,
-   "change_pct": -0.16,
-   "session_high": 683.4863,
-   "session_low": 677.9351
+   "change_pct": -1.13,
+   "session_high": 675.0,
+   "session_low": 672.97
   },
   "IWM": {
-   "price": 268.1,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 266.6,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 268.07,
-   "change_pct": 0.01,
-   "session_high": 268.88,
-   "session_low": 266.73
+   "change_pct": -0.55,
+   "session_high": 267.43,
+   "session_low": 266.6
   },
   "DIA": {
-   "price": 504.09,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 502.32,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 504.53,
-   "change_pct": -0.09,
-   "session_high": 504.92,
-   "session_low": 501.57
+   "change_pct": -0.44,
+   "session_high": 503.26,
+   "session_low": 502.32
   },
   "XLK": {
-   "price": 167.16,
-   "time": "2026-12-24T16:50:00-05:00",
+   "price": 165.02,
+   "time": "2026-12-28T07:07:02-05:00",
    "prev_close": 167.56,
-   "change_pct": -0.24,
-   "session_high": 168.28,
-   "session_low": 166.79
+   "change_pct": -1.52,
+   "session_high": 165.27,
+   "session_low": 164.7
   },
   "XLF": {
-   "price": 56.22,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 56.0,
+   "time": "2026-12-28T07:08:01-05:00",
    "prev_close": 56.1,
-   "change_pct": 0.21,
-   "session_high": 56.22,
-   "session_low": 55.66
+   "change_pct": -0.18,
+   "session_high": 56.19,
+   "session_low": 56.0
   },
   "XLV": {
-   "price": 181.87,
-   "time": "2026-12-24T16:50:00-05:00",
+   "price": 182.39,
+   "time": "2026-12-28T05:55:00-05:00",
    "prev_close": 181.48,
-   "change_pct": 0.21,
-   "session_high": 181.87,
-   "session_low": 179.84
+   "change_pct": 0.5,
+   "session_high": 182.43,
+   "session_low": 182.25
   },
   "XLE": {
-   "price": 62.08,
-   "time": "2026-12-24T16:25:00-05:00",
+   "price": 62.49,
+   "time": "2026-12-28T07:07:19-05:00",
    "prev_close": 62.08,
-   "change_pct": -0.0,
-   "session_high": 62.24,
-   "session_low": 61.42
+   "change_pct": 0.66,
+   "session_high": 62.61,
+   "session_low": 62.45
   },
   "XLI": {
    "price": 169.57,
@@ -83,36 +83,36 @@
    "session_low": 118.72
   },
   "XLP": {
-   "price": 89.1121,
-   "time": "2026-12-24T16:20:00-05:00",
+   "price": 89.3,
+   "time": "2026-12-28T07:00:04-05:00",
    "prev_close": 89.01,
-   "change_pct": 0.11,
-   "session_high": 89.1893,
-   "session_low": 88.45
+   "change_pct": 0.33,
+   "session_high": 89.78,
+   "session_low": 89.3
   },
   "XLU": {
-   "price": 43.6723,
-   "time": "2026-12-24T16:30:00-05:00",
+   "price": 43.7601,
+   "time": "2026-12-28T07:00:07-05:00",
    "prev_close": 43.69,
-   "change_pct": -0.04,
-   "session_high": 43.74,
-   "session_low": 43.16
+   "change_pct": 0.16,
+   "session_high": 43.89,
+   "session_low": 43.74
   },
   "XLB": {
    "price": 49.73,
-   "time": "2026-12-24T16:15:00-05:00",
+   "time": "2026-12-28T04:05:00-05:00",
    "prev_close": 49.73,
    "change_pct": 0.0,
-   "session_high": 49.76,
-   "session_low": 49.32
+   "session_high": 49.73,
+   "session_low": 49.73
   },
   "XLRE": {
-   "price": 45.2101,
-   "time": "2026-12-24T16:00:00-05:00",
+   "price": 45.49,
+   "time": "2026-12-28T05:40:00-05:00",
    "prev_close": 45.17,
-   "change_pct": 0.09,
-   "session_high": 45.2632,
-   "session_low": 44.68
+   "change_pct": 0.71,
+   "session_high": 45.49,
+   "session_low": 45.37
   },
   "XLC": {
    "price": 117.7,
@@ -123,204 +123,204 @@
    "session_low": 116.68
   },
   "TLT": {
-   "price": 79.73,
-   "time": "2026-12-24T16:45:00-05:00",
+   "price": 79.62,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 79.67,
-   "change_pct": 0.08,
-   "session_high": 79.94,
-   "session_low": 79.63
+   "change_pct": -0.06,
+   "session_high": 79.73,
+   "session_low": 79.5
   },
   "IEF": {
-   "price": 90.71,
-   "time": "2026-12-24T15:45:00-05:00",
+   "price": 90.75,
+   "time": "2026-12-28T05:25:00-05:00",
    "prev_close": 90.73,
-   "change_pct": -0.02,
-   "session_high": 90.8,
-   "session_low": 90.6783
+   "change_pct": 0.02,
+   "session_high": 90.75,
+   "session_low": 90.7
   },
   "SHY": {
-   "price": 81.145,
-   "time": "2026-12-24T15:50:00-05:00",
+   "price": 81.13,
+   "time": "2026-12-28T05:40:00-05:00",
    "prev_close": 81.13,
-   "change_pct": 0.02,
-   "session_high": 81.17,
-   "session_low": 81.09
+   "change_pct": 0.0,
+   "session_high": 81.13,
+   "session_low": 81.13
   },
   "GLD": {
-   "price": 332.8,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 329.4501,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 332.44,
-   "change_pct": 0.11,
-   "session_high": 335.32,
-   "session_low": 332.25
+   "change_pct": -0.9,
+   "session_high": 330.18,
+   "session_low": 329.35
   },
   "SH": {
-   "price": 33.16,
-   "time": "2026-12-24T15:55:00-05:00",
+   "price": 33.3489,
+   "time": "2026-12-28T07:00:00-05:00",
    "prev_close": 33.16,
-   "change_pct": 0.0,
-   "session_high": 33.33,
-   "session_low": 33.13
+   "change_pct": 0.57,
+   "session_high": 33.3489,
+   "session_low": 33.305
   },
   "PSQ": {
-   "price": 26.36,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 26.6,
+   "time": "2026-12-28T07:00:00-05:00",
    "prev_close": 26.3,
-   "change_pct": 0.23,
-   "session_high": 26.41,
-   "session_low": 26.2
+   "change_pct": 1.14,
+   "session_high": 26.61,
+   "session_low": 26.54
   },
   "TQQQ": {
-   "price": 54.2001,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 52.6493,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 54.49,
-   "change_pct": -0.53,
-   "session_high": 55.1495,
-   "session_low": 53.9
+   "change_pct": -3.38,
+   "session_high": 53.1,
+   "session_low": 52.6
   },
   "SQQQ": {
-   "price": 38.23,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 39.39,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 38.09,
-   "change_pct": 0.37,
-   "session_high": 38.53,
-   "session_low": 37.634
+   "change_pct": 3.41,
+   "session_high": 39.43,
+   "session_low": 39.0799
   },
   "SSO": {
-   "price": 63.7215,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 63.0008,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 63.79,
-   "change_pct": -0.11,
-   "session_high": 63.86,
-   "session_low": 63.09
+   "change_pct": -1.24,
+   "session_high": 63.19,
+   "session_low": 63.0008
   },
   "SDS": {
-   "price": 56.3584,
-   "time": "2026-12-24T15:30:00-05:00",
+   "price": 56.9698,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 56.27,
-   "change_pct": 0.16,
-   "session_high": 56.9,
-   "session_low": 56.219
+   "change_pct": 1.24,
+   "session_high": 56.97,
+   "session_low": 56.81
   },
   "AAPL": {
-   "price": 345.53,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 346.7801,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 345.67,
-   "change_pct": -0.04,
-   "session_high": 346.0,
-   "session_low": 342.6005
+   "change_pct": 0.32,
+   "session_high": 347.74,
+   "session_low": 346.1922
   },
   "MSFT": {
-   "price": 465.23,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 461.8701,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 466.63,
-   "change_pct": -0.3,
-   "session_high": 466.84,
-   "session_low": 461.36
+   "change_pct": -1.02,
+   "session_high": 462.69,
+   "session_low": 461.05
   },
   "NVDA": {
-   "price": 140.86,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 138.05,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 141.83,
-   "change_pct": -0.68,
-   "session_high": 143.5684,
-   "session_low": 139.81
+   "change_pct": -2.67,
+   "session_high": 138.45,
+   "session_low": 137.5
   },
   "AMZN": {
-   "price": 273.8287,
-   "time": "2026-12-24T16:50:00-05:00",
+   "price": 271.7057,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 274.21,
-   "change_pct": -0.14,
-   "session_high": 275.58,
-   "session_low": 273.0
+   "change_pct": -0.91,
+   "session_high": 272.1923,
+   "session_low": 271.0
   },
   "GOOGL": {
-   "price": 291.73,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 287.63,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 292.91,
-   "change_pct": -0.4,
-   "session_high": 293.52,
-   "session_low": 289.76
+   "change_pct": -1.8,
+   "session_high": 288.55,
+   "session_low": 287.03
   },
   "META": {
-   "price": 736.25,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 727.55,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 736.89,
-   "change_pct": -0.09,
-   "session_high": 744.64,
-   "session_low": 729.0
+   "change_pct": -1.27,
+   "session_high": 728.99,
+   "session_low": 726.1
   },
   "TSLA": {
-   "price": 392.14,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 385.32,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 393.52,
-   "change_pct": -0.35,
-   "session_high": 399.48,
-   "session_low": 391.6
+   "change_pct": -2.08,
+   "session_high": 385.68,
+   "session_low": 384.0
   },
   "AVGO": {
-   "price": 396.79,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 393.4084,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 398.38,
-   "change_pct": -0.4,
-   "session_high": 401.48,
-   "session_low": 396.0006
+   "change_pct": -1.25,
+   "session_high": 395.25,
+   "session_low": 391.77
   },
   "AMD": {
-   "price": 479.7,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 465.75,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 481.1,
-   "change_pct": -0.29,
-   "session_high": 492.1695,
-   "session_low": 478.0
+   "change_pct": -3.19,
+   "session_high": 470.0,
+   "session_low": 465.25
   },
   "NFLX": {
-   "price": 65.5,
-   "time": "2026-12-24T16:50:00-05:00",
+   "price": 65.6211,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 65.59,
-   "change_pct": -0.14,
-   "session_high": 65.75,
-   "session_low": 64.82
+   "change_pct": 0.05,
+   "session_high": 65.73,
+   "session_low": 65.4
   },
   "JPM": {
-   "price": 311.93,
-   "time": "2026-12-24T16:55:00-05:00",
+   "price": 310.03,
+   "time": "2026-12-28T07:01:47-05:00",
    "prev_close": 311.5,
-   "change_pct": 0.14,
-   "session_high": 312.15,
-   "session_low": 309.9175
+   "change_pct": -0.47,
+   "session_high": 311.4935,
+   "session_low": 310.03
   },
   "UNH": {
-   "price": 350.4,
-   "time": "2026-12-24T16:15:00-05:00",
+   "price": 350.97,
+   "time": "2026-12-28T06:00:00-05:00",
    "prev_close": 350.35,
-   "change_pct": 0.01,
-   "session_high": 353.635,
-   "session_low": 346.0
+   "change_pct": 0.18,
+   "session_high": 351.36,
+   "session_low": 350.6
   },
   "LLY": {
-   "price": 1349.17,
-   "time": "2026-12-24T16:50:00-05:00",
+   "price": 1357.0,
+   "time": "2026-12-28T07:05:00-05:00",
    "prev_close": 1349.8101,
-   "change_pct": -0.05,
-   "session_high": 1351.11,
-   "session_low": 1331.0
+   "change_pct": 0.53,
+   "session_high": 1361.3,
+   "session_low": 1355.33
   },
   "XOM": {
-   "price": 160.03,
-   "time": "2026-12-24T16:20:00-05:00",
+   "price": 161.74,
+   "time": "2026-12-28T07:00:00-05:00",
    "prev_close": 160.16,
-   "change_pct": -0.08,
-   "session_high": 160.2499,
-   "session_low": 158.53
+   "change_pct": 0.99,
+   "session_high": 161.9133,
+   "session_low": 161.28
   },
   "COST": {
-   "price": 1051.0374,
-   "time": "2026-12-24T14:25:00-05:00",
+   "price": 1062.5,
+   "time": "2026-12-28T07:08:48-05:00",
    "prev_close": 1051.8101,
-   "change_pct": -0.07,
-   "session_high": 1053.1899,
-   "session_low": 1047.15
+   "change_pct": 1.02,
+   "session_high": 1063.0,
+   "session_low": 1058.9983
   }
  }
 }
