@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-30T01:36:06+00:00",
+ "generated_at": "2026-12-30T08:37:55+00:00",
  "as_of": "2026-12-29",
- "uses_live_quote_for_today": true,
+ "uses_live_quote_for_today": false,
  "rules": "Same rules as scripts/backtest.py. See results/backtest.json for how each did since 2005.",
  "trend_filter": {
   "by_index": {
    "SPY": {
-    "price": 736.44,
+    "price": 736.27,
     "sma200": 733.66,
-    "pct_above_sma200": 0.38,
+    "pct_above_sma200": 0.36,
     "uptrend": true
    },
    "QQQ": {
-    "price": 675.37,
+    "price": 674.72,
     "sma200": 687.47,
-    "pct_above_sma200": -1.76,
+    "pct_above_sma200": -1.85,
     "uptrend": false
    },
    "IWM": {
-    "price": 266.69,
+    "price": 266.58,
     "sma200": 278.83,
-    "pct_above_sma200": -4.35,
+    "pct_above_sma200": -4.39,
     "uptrend": false
    }
   },
@@ -28,15 +28,15 @@
  },
  "sector_momentum": {
   "ranking_6m_pct": {
-   "XLE": 20.39,
-   "XLV": 15.65,
-   "XLP": 9.35,
-   "XLF": 5.07,
+   "XLE": 20.33,
+   "XLV": 15.43,
+   "XLP": 9.23,
+   "XLF": 5.18,
    "XLY": 1.43,
    "XLB": -0.4,
-   "XLU": -2.42,
-   "XLI": -8.4,
-   "XLK": -12.45
+   "XLU": -2.36,
+   "XLI": -8.14,
+   "XLK": -12.48
   },
   "top3": [
    "XLE",
@@ -47,18 +47,18 @@
  },
  "dual_momentum": {
   "returns_12m_pct": {
-   "SPY": 7.87,
-   "QQQ": 8.81,
-   "IWM": 7.23,
-   "SHY": 1.58
+   "SPY": 7.84,
+   "QQQ": 8.7,
+   "IWM": 7.18,
+   "SHY": 1.56
   },
   "pick": "QQQ"
  },
  "mean_reversion": {
   "SPY": {
-   "price": 736.44,
-   "rsi2": 45.7,
-   "sma5": 735.68,
+   "price": 736.27,
+   "rsi2": 44.4,
+   "sma5": 735.64,
    "sma200": 733.66,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -66,9 +66,9 @@
    "note": "no dip signal"
   },
   "QQQ": {
-   "price": 675.37,
-   "rsi2": 32.5,
-   "sma5": 676.27,
+   "price": 674.72,
+   "rsi2": 29.8,
+   "sma5": 676.14,
    "sma200": 687.47,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -76,9 +76,9 @@
    "note": "no dip signal"
   },
   "IWM": {
-   "price": 266.69,
-   "rsi2": 35.0,
-   "sma5": 266.86,
+   "price": 266.58,
+   "rsi2": 32.8,
+   "sma5": 266.84,
    "sma200": 278.83,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -86,19 +86,19 @@
    "note": "no dip signal"
   },
   "XLK": {
-   "price": 166.36,
-   "rsi2": 30.8,
-   "sma5": 166.56,
-   "sma200": 173.54,
+   "price": 166.3,
+   "rsi2": 29.9,
+   "sma5": 166.55,
+   "sma200": 173.53,
    "above_sma200": false,
    "dip_trade_open": false,
    "entered": null,
    "note": "no dip signal"
   },
   "XLF": {
-   "price": 55.91,
-   "rsi2": 62.9,
-   "sma5": 55.75,
+   "price": 55.97,
+   "rsi2": 75.6,
+   "sma5": 55.76,
    "sma200": 54.13,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -106,9 +106,9 @@
    "note": "no dip signal"
   },
   "XLV": {
-   "price": 182.05,
-   "rsi2": 94.9,
-   "sma5": 180.64,
+   "price": 181.71,
+   "rsi2": 93.3,
+   "sma5": 180.57,
    "sma200": 162.77,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -116,7 +116,7 @@
    "note": "no dip signal"
   },
   "XLE": {
-   "price": 63.14,
+   "price": 63.11,
    "rsi2": 99.6,
    "sma5": 62.1,
    "sma200": 59.69,
@@ -126,9 +126,9 @@
    "note": "no dip signal"
   },
   "XLI": {
-   "price": 168.66,
-   "rsi2": 38.7,
-   "sma5": 168.6,
+   "price": 169.13,
+   "rsi2": 53.7,
+   "sma5": 168.69,
    "sma200": 171.38,
    "above_sma200": false,
    "dip_trade_open": false,
@@ -146,9 +146,9 @@
    "note": "no dip signal"
   },
   "XLP": {
-   "price": 89.35,
-   "rsi2": 93.1,
-   "sma5": 88.8,
+   "price": 89.24,
+   "rsi2": 83.0,
+   "sma5": 88.77,
    "sma200": 83.97,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -156,9 +156,9 @@
    "note": "no dip signal"
   },
   "XLU": {
-   "price": 43.56,
-   "rsi2": 59.8,
-   "sma5": 43.46,
+   "price": 43.59,
+   "rsi2": 67.8,
+   "sma5": 43.47,
    "sma200": 43.31,
    "above_sma200": true,
    "dip_trade_open": false,
@@ -193,7 +193,7 @@
    "rule": "Total in 2x/3x ETFs (TQQQ, SSO, QLD, UPRO and similar) stays at or under max_leveraged_pct_of_equity. Backtest 2005 on: Sharpe 0.85 vs 0.72, worst 8 sessions -9.8% vs -20.3%."
   },
   "calendar": {
-   "session_date": "2026-12-29",
+   "session_date": "2026-12-30",
    "pre_holiday_session": false,
    "last_session_of_year": false,
    "turn_of_month_window": false,
