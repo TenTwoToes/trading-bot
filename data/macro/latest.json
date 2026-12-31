@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T09:55:32+00:00",
+ "generated_at": "2026-12-31T17:35:18+00:00",
  "regime": "neutral",
- "regime_why": "VIX 17.7, VIX/VIX3M 0.92",
- "vix_term_ratio": 0.924,
+ "regime_why": "VIX 18.7, VIX/VIX3M 0.93",
+ "vix_term_ratio": 0.929,
  "how_to_read": {
   "regime": "risk-on: VIX 16 or less and calm term structure. risk-off: VIX 25 or more, VIX above VIX3M (stress now), or high-yield bonds down 1.5% in 5 days. Otherwise neutral.",
   "TNX_10y_yield": "10-year yield in percent. A fast rise hurts growth stocks and QQQ.",
@@ -10,84 +10,84 @@
  },
  "gauges": {
   "VIX": {
-   "last": 17.66,
+   "last": 18.74,
    "date": "2026-12-31",
-   "chg_1d": 0.84,
-   "chg_1d_pct": 4.99,
-   "chg_5d_pct": 12.63,
-   "pctile_1y": 51.8
+   "chg_1d": 1.92,
+   "chg_1d_pct": 11.41,
+   "chg_5d_pct": 19.52,
+   "pctile_1y": 65.1
   },
   "VIX9D": {
-   "last": 14.8,
-   "date": "2026-12-30",
-   "chg_1d": 1.72,
-   "chg_1d_pct": 13.15,
-   "chg_5d_pct": -1.33,
-   "pctile_1y": 38.6
+   "last": 17.02,
+   "date": "2026-12-31",
+   "chg_1d": 2.22,
+   "chg_1d_pct": 15.0,
+   "chg_5d_pct": 33.49,
+   "pctile_1y": 59.5
   },
   "VIX3M": {
-   "last": 19.12,
-   "date": "2026-12-30",
-   "chg_1d": 0.67,
-   "chg_1d_pct": 3.63,
-   "chg_5d_pct": -5.02,
-   "pctile_1y": 30.7
+   "last": 20.17,
+   "date": "2026-12-31",
+   "chg_1d": 1.05,
+   "chg_1d_pct": 5.49,
+   "chg_5d_pct": 5.27,
+   "pctile_1y": 50.8
   },
   "TNX_10y_yield": {
-   "last": 5.056,
-   "date": "2026-12-30",
-   "chg_1d": -0.008,
-   "chg_1d_pct": -0.16,
-   "chg_5d_pct": 0.9,
-   "pctile_1y": 88.5
+   "last": 5.187,
+   "date": "2026-12-31",
+   "chg_1d": 0.131,
+   "chg_1d_pct": 2.59,
+   "chg_5d_pct": 3.16,
+   "pctile_1y": 94.8
   },
   "IRX_13w_yield": {
-   "last": 4.303,
-   "date": "2026-12-30",
-   "chg_1d": -0.022,
-   "chg_1d_pct": -0.51,
-   "chg_5d_pct": -0.62,
-   "pctile_1y": 98.0
+   "last": 4.3,
+   "date": "2026-12-31",
+   "chg_1d": -0.003,
+   "chg_1d_pct": -0.07,
+   "chg_5d_pct": -0.81,
+   "pctile_1y": 97.2
   },
   "DXY_dollar": {
-   "last": 106.931,
+   "last": 107.379,
    "date": "2026-12-31",
-   "chg_1d": -0.069,
-   "chg_1d_pct": -0.06,
-   "chg_5d_pct": 0.53,
-   "pctile_1y": 99.6
+   "chg_1d": 0.379,
+   "chg_1d_pct": 0.35,
+   "chg_5d_pct": 0.95,
+   "pctile_1y": 100.0
   },
   "CL_crude": {
-   "last": 80.64,
+   "last": 80.94,
    "date": "2026-12-31",
-   "chg_1d": 4.28,
-   "chg_1d_pct": 5.61,
-   "chg_5d_pct": -0.8,
-   "pctile_1y": 31.3
+   "chg_1d": 4.58,
+   "chg_1d_pct": 6.0,
+   "chg_5d_pct": -0.43,
+   "pctile_1y": 32.1
   },
   "GC_gold": {
-   "last": 3575.3,
+   "last": 3593.7,
    "date": "2026-12-31",
-   "chg_1d": 41.7,
-   "chg_1d_pct": 1.18,
-   "chg_5d_pct": -1.2,
+   "chg_1d": 60.1,
+   "chg_1d_pct": 1.7,
+   "chg_5d_pct": -0.69,
    "pctile_1y": 2.4
   },
   "BTC": {
-   "last": 50853.91,
+   "last": 49127.961,
    "date": "2026-12-31",
-   "chg_1d": 915.707,
-   "chg_1d_pct": 1.83,
-   "chg_5d_pct": 3.16,
-   "pctile_1y": 7.7
+   "chg_1d": -810.242,
+   "chg_1d_pct": -1.62,
+   "chg_5d_pct": -0.34,
+   "pctile_1y": 6.0
   },
   "HYG_high_yield": {
-   "last": 76.08,
-   "date": "2026-12-30",
-   "chg_1d": -0.2,
-   "chg_1d_pct": -0.26,
-   "chg_5d_pct": -0.05,
-   "pctile_1y": 26.7
+   "last": 75.745,
+   "date": "2026-12-31",
+   "chg_1d": -0.335,
+   "chg_1d_pct": -0.44,
+   "chg_5d_pct": -0.6,
+   "pctile_1y": 12.7
   }
  },
  "calendar_us": [
