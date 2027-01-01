@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:51:26+00:00",
+ "generated_at": "2027-01-01T03:22:54+00:00",
  "regime": "neutral",
  "regime_why": "VIX 17.7, VIX/VIX3M 0.89",
  "vix_term_ratio": 0.893,
@@ -50,9 +50,9 @@
    "pctile_1y": 98.0
   },
   "DXY_dollar": {
-   "last": 107.449,
+   "last": 107.447,
    "date": "2026-12-31",
-   "chg_1d": 0.449,
+   "chg_1d": 0.447,
    "chg_1d_pct": 0.42,
    "chg_5d_pct": 1.01,
    "pctile_1y": 100.0
@@ -74,12 +74,12 @@
    "pctile_1y": 2.4
   },
   "BTC": {
-   "last": 49575.129,
-   "date": "2026-12-31",
-   "chg_1d": -363.074,
-   "chg_1d_pct": -0.73,
-   "chg_5d_pct": 0.56,
-   "pctile_1y": 6.8
+   "last": 49282.422,
+   "date": "2027-01-01",
+   "chg_1d": -655.781,
+   "chg_1d_pct": -1.31,
+   "chg_5d_pct": -0.03,
+   "pctile_1y": 6.6
   },
   "HYG_high_yield": {
    "last": 75.58,
