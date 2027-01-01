@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:22:54+00:00",
+ "generated_at": "2027-01-01T11:32:08+00:00",
  "regime": "neutral",
  "regime_why": "VIX 17.7, VIX/VIX3M 0.89",
  "vix_term_ratio": 0.893,
@@ -15,7 +15,7 @@
    "chg_1d": 0.87,
    "chg_1d_pct": 5.17,
    "chg_5d_pct": 12.82,
-   "pctile_1y": 52.2
+   "pctile_1y": 52.0
   },
   "VIX9D": {
    "last": 15.28,
@@ -50,36 +50,36 @@
    "pctile_1y": 98.0
   },
   "DXY_dollar": {
-   "last": 107.447,
+   "last": 107.44,
    "date": "2026-12-31",
-   "chg_1d": 0.447,
-   "chg_1d_pct": 0.42,
+   "chg_1d": 0.44,
+   "chg_1d_pct": 0.41,
    "chg_5d_pct": 1.01,
    "pctile_1y": 100.0
   },
   "CL_crude": {
-   "last": 80.64,
+   "last": 80.87,
    "date": "2026-12-31",
-   "chg_1d": 4.28,
-   "chg_1d_pct": 5.61,
-   "chg_5d_pct": -0.8,
-   "pctile_1y": 31.3
+   "chg_1d": 4.51,
+   "chg_1d_pct": 5.91,
+   "chg_5d_pct": -0.52,
+   "pctile_1y": 31.5
   },
   "GC_gold": {
-   "last": 3588.9,
+   "last": 3596.7,
    "date": "2026-12-31",
-   "chg_1d": 55.3,
-   "chg_1d_pct": 1.56,
-   "chg_5d_pct": -0.82,
+   "chg_1d": 63.1,
+   "chg_1d_pct": 1.79,
+   "chg_5d_pct": -0.61,
    "pctile_1y": 2.4
   },
   "BTC": {
-   "last": 49282.422,
+   "last": 49487.77,
    "date": "2027-01-01",
-   "chg_1d": -655.781,
-   "chg_1d_pct": -1.31,
-   "chg_5d_pct": -0.03,
-   "pctile_1y": 6.6
+   "chg_1d": 164.582,
+   "chg_1d_pct": 0.33,
+   "chg_5d_pct": 0.51,
+   "pctile_1y": 7.1
   },
   "HYG_high_yield": {
    "last": 75.58,
