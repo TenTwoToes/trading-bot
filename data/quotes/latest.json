@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:00:44+00:00",
+ "generated_at": "2027-01-02T00:39:42+00:00",
  "note": "Delayed quotes from Yahoo via yfinance, including pre/post-market. 'prev_close' is the last regular-session close.",
  "quotes": {
   "SPY": {
@@ -100,7 +100,7 @@
   },
   "XLB": {
    "price": 49.075,
-   "time": "2026-12-31T18:10:00-05:00",
+   "time": "2026-12-31T18:12:34-05:00",
    "prev_close": 48.92,
    "change_pct": 0.32,
    "session_high": 49.6841,
@@ -116,7 +116,7 @@
   },
   "XLC": {
    "price": 114.03,
-   "time": "2026-12-31T18:30:00-05:00",
+   "time": "2026-12-31T18:31:58-05:00",
    "prev_close": 113.92,
    "change_pct": 0.1,
    "session_high": 114.38,
